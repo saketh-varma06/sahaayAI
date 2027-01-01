@@ -1,0 +1,466 @@
+[
+  {
+    "id": "mpc-after-10",
+    "stage": "after_10",
+    "name": "MPC (Mathematics, Physics, Chemistry)",
+    "stream_code": "MPC",
+    "category": "Intermediate / Higher Secondary",
+    "subjects": ["Mathematics", "Physics", "Chemistry", "English", "Second Language"],
+    "description": "A rigorous foundation in quantitative reasoning, analytical thinking, and physical sciences for students aiming for technology, engineering, architecture, and mathematics.",
+    "suitable_for": [
+      "Students who enjoy solving numerical problems and mathematical equations",
+      "Curious about how machines, software, and physical systems operate",
+      "Interested in engineering, technology, computing, or scientific research"
+    ],
+    "possible_courses": [
+      "B.Tech / B.E. (Engineering in CSE, ECE, Mechanical, Civil, AI/ML)",
+      "B.Sc Computer Science / Data Science / Mathematics / Physics",
+      "B.Arch (Architecture) & Planning",
+      "BCA (Bachelor of Computer Applications)",
+      "Integrated M.Sc in Mathematics / Physics / Statistics",
+      "Commercial Pilot Training / Aviation",
+      "Merchant Navy & Technical Defence Entry"
+    ],
+    "possible_careers": [
+      "Software Developer", "Data Analyst", "Civil Engineer",
+      "Robotics Engineer", "AI/ML Engineer", "Architect",
+      "Mathematician", "Defence Technical Officer", "Scientist"
+    ],
+    "skills": ["Mathematical Problem Solving", "Logical Reasoning", "Analytical Thinking", "Algorithmic Logic"],
+    "entrance_exams": [
+      "JEE Main & Advanced (National Engineering)",
+      "TS EAMCET / AP EAPCET (State Engineering)",
+      "BITSAT / State University Tests",
+      "NDA (National Defence Academy - Naval/Air Force Wings)",
+      "NATA / JEE Main Paper 2 (Architecture)"
+    ],
+    "duration_info": "Typically 2 years (Class 11 & Class 12 / Intermediate 1st & 2nd Year)",
+    "important_to_verify": [
+      "Verify state board vs CBSE/ICSE curriculum requirements",
+      "Check minimum marks criteria (usually 50-60% in Class 10 Maths & Science)",
+      "Ensure balance between board syllabus and entrance exam preparation"
+    ],
+    "routes": [
+      {
+        "name": "Standard Degree Route",
+        "description": "Intermediate MPC (2 yrs) → B.Tech / B.Sc (4 / 3 yrs) → Industry Employment or M.Tech / MS"
+      },
+      {
+        "name": "Diploma / Lateral Route",
+        "description": "Can transition to 3-year Polytechnic or take lateral entry into 2nd year engineering"
+      },
+      {
+        "name": "Skill & Certification Route",
+        "description": "Intermediate MPC + programming certifications (Python/Web Development) → Junior Developer or Freelancing"
+      },
+      {
+        "name": "Government Examination Route",
+        "description": "NDA entrance, SSC CHSL technical cadres, Indian Coast Guard, State Technical Cadres"
+      }
+    ],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "aicte-pragati-girls", "siemens-scholarship-program", "reliance-foundation-ug"],
+    "sources": ["State Board of Intermediate Education & AICTE Guidelines"],
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "bipc-after-10",
+    "stage": "after_10",
+    "name": "BiPC (Biology, Physics, Chemistry)",
+    "stream_code": "BiPC",
+    "category": "Intermediate / Higher Secondary",
+    "subjects": ["Biology (Botany & Zoology)", "Physics", "Chemistry", "English", "Second Language"],
+    "description": "Focused on the living world, biological systems, healthcare, agriculture, and natural sciences.",
+    "suitable_for": [
+      "Students fascinated by the human body, animals, plants, and ecosystems",
+      "Motivated by caring for others, healthcare, or agricultural development",
+      "Comfortable with detailed observational study, memory, and laboratory diagrams"
+    ],
+    "possible_courses": [
+      "MBBS (Medicine & Surgery) & BDS (Dental Surgery)",
+      "BAMS / BHMS / BUMS (Ayush & Alternative Medicine)",
+      "B.Sc Nursing & B.P.T (Physiotherapy)",
+      "B.Pharm & Pharm.D (Pharmacy)",
+      "B.Sc Agriculture / Horticulture / Forestry / Sericulture",
+      "B.V.Sc & A.H (Veterinary Science & Animal Husbandry)",
+      "B.Sc Biotechnology / Microbiology / Biochemistry / Genetics",
+      "Allied Health Sciences (Cardiology tech, Radiology tech, Lab tech)"
+    ],
+    "possible_careers": [
+      "Doctor / Surgeon", "Dentist", "Pharmacist", "Nurse",
+      "Agriculture Officer", "Veterinary Doctor", "Biotechnologist",
+      "Nutritionist / Dietician", "Medical Lab Technologist"
+    ],
+    "skills": ["Scientific Observation", "Empathetic Care", "Biological Classification", "Laboratory Analysis"],
+    "entrance_exams": [
+      "NEET-UG (National Eligibility cum Entrance Test for Medical/Dental/Ayush)",
+      "TS EAMCET / AP EAPCET (Agriculture & Pharmacy streams)",
+      "ICAR AIEEA (National Agriculture & Allied Sciences)",
+      "State Para-medical & Nursing Entrance Tests"
+    ],
+    "duration_info": "Typically 2 years (Class 11 & Class 12 / Intermediate)",
+    "important_to_verify": [
+      "Medical degrees require high competition and extensive preparation",
+      "Numerous rewarding non-MBBS healthcare and agriculture pathways exist",
+      "Check recognized medical and pharmacy council accreditations"
+    ],
+    "routes": [
+      {
+        "name": "Clinical Healthcare Route",
+        "description": "BiPC (2 yrs) → NEET-UG → MBBS/BDS/BAMS (5.5 yrs) → Internship & Clinical Practice"
+      },
+      {
+        "name": "Allied Health & Nursing Route",
+        "description": "BiPC (2 yrs) → B.Sc Nursing / Physiotherapy / Lab Science (3-4 yrs) → Hospital / Diagnostic Services"
+      },
+      {
+        "name": "Agriculture & Research Route",
+        "description": "BiPC (2 yrs) → B.Sc Agriculture / Biotech (4 yrs) → Agro-industry, Research, or Agriculture Officer exams"
+      },
+      {
+        "name": "Pharmacy & Industry Route",
+        "description": "BiPC (2 yrs) → B.Pharm (4 yrs) → Pharmaceutical formulation, Quality Control, or Drug Safety"
+      }
+    ],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "ongc-foundation-scholarship", "hdfc-parivartan-ecss", "reliance-foundation-ug"],
+    "sources": ["National Medical Commission (NMC) & ICAR Academic Guidelines"],
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "mec-after-10",
+    "stage": "after_10",
+    "name": "MEC (Mathematics, Economics, Commerce)",
+    "stream_code": "MEC",
+    "category": "Intermediate / Higher Secondary",
+    "subjects": ["Mathematics", "Economics", "Commerce & Accountancy", "English", "Second Language"],
+    "description": "A powerful combination linking commercial and business acumen with quantitative mathematical rigor.",
+    "suitable_for": [
+      "Students who enjoy both mathematics and business concepts",
+      "Interested in how money, markets, banking, and global trade operate",
+      "Looking forward to corporate finance, analytics, or professional accounting"
+    ],
+    "possible_courses": [
+      "B.Com (Honours / Computer Applications / Financial Markets)",
+      "B.A. Economics (Honours) / Econometrics",
+      "BBA / BMS (Bachelor of Business Administration)",
+      "CA (Chartered Accountancy - Foundation route)",
+      "CMA (Cost and Management Accountancy)",
+      "CS (Company Secretary)",
+      "B.Sc Statistics & Data Analytics",
+      "Integrated MBA programs"
+    ],
+    "possible_careers": [
+      "Chartered Accountant", "Financial Analyst", "Economist",
+      "Investment Banker", "Risk Analyst", "Business Consultant",
+      "Auditor", "Actuary", "Stock Market Trader"
+    ],
+    "skills": ["Financial Literacy", "Statistical Analysis", "Business Strategy", "Logical Auditing"],
+    "entrance_exams": [
+      "CA Foundation / CMA Foundation / CS EET",
+      "CUET-UG (Central Universities entrance for Economics/B.Com)",
+      "IPMAT (Integrated Programme in Management at IIMs)",
+      "State University Degree Admissions"
+    ],
+    "duration_info": "Typically 2 years (Class 11 & Class 12 / Intermediate)",
+    "important_to_verify": [
+      "Mathematics in MEC keeps quantitative data science and economics doors wide open",
+      "Verify registration cycles with ICAI for CA Foundation while studying",
+      "Check whether mathematics is mandatory for specific premier commerce colleges"
+    ],
+    "routes": [
+      {
+        "name": "Professional Accounting Route",
+        "description": "MEC (2 yrs) → CA Foundation + B.Com → Articleship → Qualified Chartered Accountant"
+      },
+      {
+        "name": "Management & Corporate Route",
+        "description": "MEC (2 yrs) → BBA/BMS (3 yrs) → Corporate Analyst → MBA in Finance/Marketing"
+      },
+      {
+        "name": "Economics & Analytics Route",
+        "description": "MEC (2 yrs) → B.A./B.Sc Economics (3 yrs) → Economic Consulting, Policy Think Tanks, or RBI Grade B"
+      }
+    ],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "central-sector-scheme-csss", "kotak-kanya-scholarship", "lic-golden-jubilee"],
+    "sources": ["Institute of Chartered Accountants of India (ICAI) & State Intermediate Boards"],
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "cec-after-10",
+    "stage": "after_10",
+    "name": "CEC (Civics, Economics, Commerce)",
+    "stream_code": "CEC",
+    "category": "Intermediate / Higher Secondary",
+    "subjects": ["Civics (Political System & Constitution)", "Economics", "Commerce", "English", "Second Language"],
+    "description": "Focuses on commercial institutions, trade, governance, public affairs, and legal frameworks without higher mathematics pressure.",
+    "suitable_for": [
+      "Students interested in law, governance, business operations, and public service",
+      "Comfortable with descriptive reading, conceptual understanding, and discussions",
+      "Prefer commercial subjects without pure calculus or advanced trigonometry"
+    ],
+    "possible_courses": [
+      "B.Com (General, Tax, Banking, Computers)",
+      "B.A. (Public Administration, Political Science, Economics)",
+      "5-Year Integrated Law (BA LLB / BBA LLB / B.Com LLB)",
+      "BBA (Bachelor of Business Administration)",
+      "Bachelor of Journalism & Mass Communication (BJMC)",
+      "Bachelor of Social Work (BSW)",
+      "Hotel Management & Hospitality degrees"
+    ],
+    "possible_careers": [
+      "Lawyer / Legal Advisor", "Civil Servant (UPSC / State PSC)",
+      "Bank Officer", "Tax Consultant", "Journalist",
+      "Human Resource Manager", "Public Administrator", "Retail Manager"
+    ],
+    "skills": ["Legal & Civic Awareness", "Verbal & Written Communication", "Accounting Basics", "Public Policy Understanding"],
+    "entrance_exams": [
+      "CLAT / AILET / TS LAWCET (Law entrance examinations)",
+      "CUET-UG (Law, B.Com, and Arts courses)",
+      "State University Degree Counselling",
+      "Banking & SSC non-technical competitive examinations"
+    ],
+    "duration_info": "Typically 2 years (Class 11 & Class 12 / Intermediate)",
+    "important_to_verify": [
+      "Excellent pathway for integrated 5-year law and civil services preparation",
+      "Some universities mandate Class 12 Maths for B.Com (Honours); verify requirements",
+      "Focus on active communication and reading habits"
+    ],
+    "routes": [
+      {
+        "name": "Legal Career Route",
+        "description": "CEC (2 yrs) → CLAT / TS LAWCET → 5-Year Integrated B.Com LLB → Bar Council Enrolment & Court Practice"
+      },
+      {
+        "name": "Public Services & Governance Route",
+        "description": "CEC (2 yrs) → Degree in Arts/Commerce → Civil Services Coaching → UPSC / Group-1 Administrative Exams"
+      },
+      {
+        "name": "Banking & Commerce Route",
+        "description": "CEC (2 yrs) → B.Com (3 yrs) → IBPS Bank PO / Clerk Exams or Private Banking Roles"
+      }
+    ],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "santoor-women-scholarship", "tata-trust-means-grant", "lic-golden-jubilee"],
+    "sources": ["State Intermediate Boards & Bar Council of India Guidelines"],
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "humanities-arts-after-10",
+    "stage": "after_10",
+    "name": "Humanities & Arts (HEC / Social Sciences)",
+    "stream_code": "Humanities",
+    "category": "Intermediate / Higher Secondary",
+    "subjects": ["History", "Political Science", "Geography", "Sociology", "Psychology", "Economics", "Languages / Literature"],
+    "description": "Deep exploration of human culture, society, psychology, governance, historical events, and creative expression.",
+    "suitable_for": [
+      "Students passionate about history, societal change, reading, and creative writing",
+      "Interested in understanding human behavior, culture, and community welfare",
+      "Aiming for civil services, media, psychology, design, or social development"
+    ],
+    "possible_courses": [
+      "B.A. (History, Political Science, Psychology, Sociology, English Literature)",
+      "Integrated 5-Year Law (BA LLB)",
+      "B.Des (Design: Fashion, Industrial, Visual Communication)",
+      "BJMC (Journalism and Mass Communication)",
+      "B.El.Ed (Elementary Education & Teaching)",
+      "B.A. International Relations & Public Policy",
+      "B.A. Fine Arts & Performing Arts"
+    ],
+    "possible_careers": [
+      "Civil Services Administrator", "Psychologist / Counsellor",
+      "Journalist / Editor", "Lawyer / Judge", "Policy Analyst",
+      "Social Worker / NGO Leader", "Historian / Curator", "Teacher / Professor", "UI/UX & Graphic Designer"
+    ],
+    "skills": ["Critical Thinking", "Qualitative Research", "Social Empathy", "Writing & Narrative Construction"],
+    "entrance_exams": [
+      "CUET-UG (Central Universities like DU, JNU, HCU)",
+      "CLAT / State LAWCET (Law)",
+      "NID / NIFT / UCEED (Design)",
+      "TISS BAT (Social Sciences)",
+      "State Degree Admissions"
+    ],
+    "duration_info": "Typically 2 years (Class 11 & Class 12 / Intermediate)",
+    "important_to_verify": [
+      "Humanities offers some of the highest-impact civil service and policy careers",
+      "Complement studies with digital tools (content creation, graphic design, foreign languages)",
+      "Check availability of specific subject combinations in local junior colleges"
+    ],
+    "routes": [
+      {
+        "name": "Civil Services & Leadership Route",
+        "description": "Humanities (2 yrs) → B.A. Political Science/History (3 yrs) → UPSC Civil Services Preparation"
+      },
+      {
+        "name": "Psychology & Wellness Route",
+        "description": "Humanities (2 yrs) → B.A. Psychology (3 yrs) → M.Sc/M.A. Clinical Psychology → Licensed Practitioner"
+      },
+      {
+        "name": "Media & Creative Route",
+        "description": "Humanities (2 yrs) → Journalism or Design Degree (3-4 yrs) → Media Houses, Digital Agencies, Production"
+      }
+    ],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "central-sector-scheme-csss", "santoor-women-scholarship"],
+    "sources": ["National Council of Educational Research and Training (NCERT)"],
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "polytechnic-diploma-after-10",
+    "stage": "after_10",
+    "name": "Polytechnic Diploma (Engineering & Technical)",
+    "stream_code": "Polytechnic",
+    "category": "Technical Education",
+    "subjects": ["Applied Mathematics", "Engineering Physics", "Engineering Chemistry", "Branch Specific Practical Labs", "Workshop Practice"],
+    "description": "Hands-on, job-oriented technical education emphasizing practical lab workshops, industry fundamentals, and engineering skills immediately after Class 10.",
+    "suitable_for": [
+      "Students eager for hands-on technical work rather than purely abstract theory",
+      "Wanting an affordable, early technical qualification leading to employment or lateral engineering",
+      "Interested in computers, machines, circuits, construction, or manufacturing"
+    ],
+    "possible_courses": [
+      "Diploma in Computer Engineering / Information Technology",
+      "Diploma in Mechanical Engineering",
+      "Diploma in Civil Engineering",
+      "Diploma in Electrical and Electronics Engineering (EEE)",
+      "Diploma in Electronics and Communication (ECE)",
+      "Diploma in Automobile Engineering",
+      "Diploma in Agriculture / Mining / Chemical Engineering",
+      "Lateral Entry B.Tech (Direct 2nd Year B.Tech admission via ECET)"
+    ],
+    "possible_careers": [
+      "Junior Engineer (JE)", "CAD Draughtsman", "Network Technician",
+      "Machine Operator", "Site Supervisor", "Hardware Specialist",
+      "Plant Maintenance Technician", "Senior Engineer (after lateral B.Tech)"
+    ],
+    "skills": ["Hands-on Engineering Skills", "CAD & Technical Drawing", "Troubleshooting & Repair", "Workshop Safety"],
+    "entrance_exams": [
+      "POLYCET (State Polytechnic Common Entrance Test in Telangana & AP)",
+      "State Directorate of Technical Education Admission Windows"
+    ],
+    "duration_info": "Typically 3 years (6 semesters); varies by program and institution",
+    "important_to_verify": [
+      "Allows direct entry into 2nd year of B.Tech (Lateral Entry via ECET) without Class 11-12",
+      "Verify state board accreditation (SBTET) and AICTE approval",
+      "Strong demand for skilled diploma holders in government PSUs (Railways, DRDO, State Power Gen)"
+    ],
+    "routes": [
+      {
+        "name": "Direct Industry Employment",
+        "description": "Polytechnic Diploma (3 yrs) → Campus Placement / PSU Apprenticeship → Junior Technical Officer"
+      },
+      {
+        "name": "Lateral Entry Engineering Route",
+        "description": "Polytechnic Diploma (3 yrs) → ECET Entrance → Direct 2nd Year B.Tech (3 yrs) → Full Graduate Engineer"
+      },
+      {
+        "name": "Government Technical Examinations",
+        "description": "Diploma → RRB Junior Engineer, SSC JE, DRDO CEPTAM, ISRO Technical Assistant"
+      }
+    ],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "sitaram-jindal-foundation", "hdfc-parivartan-ecss"],
+    "sources": ["State Board of Technical Education and Training (SBTET)"],
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "iti-vocational-after-10",
+    "stage": "after_10",
+    "name": "ITI & Vocational Skill Courses",
+    "stream_code": "ITI",
+    "category": "Vocational Skill Training",
+    "subjects": ["Trade Theory", "Trade Practical", "Engineering Drawing", "Workshop Calculation & Science", "Employability Skills"],
+    "description": "Skill-first vocational training administered by National Council for Vocational Training (NCVT) for fast-track employment in specialized industrial trades.",
+    "suitable_for": [
+      "Students wanting practical, job-ready skills in the shortest possible timeframe",
+      "Seeking immediate earning capacity or trade entrepreneurship (opening own workshop)",
+      "Enjoys working with tools, electrical circuits, machinery, or hands-on craftsmanship"
+    ],
+    "possible_courses": [
+      "Electrician Trade (2 Years)",
+      "Fitter Trade (2 Years)",
+      "COPA - Computer Operator & Programming Assistant (1 Year)",
+      "Welder (Gas & Electric) (1 Year)",
+      "Mechanic Motor Vehicle / Diesel Mechanic (1-2 Years)",
+      "Refrigeration and Air Conditioning (RAC) (2 Years)",
+      "Plumber Trade (1 Year)",
+      "Draughtsman (Civil / Mechanical) (2 Years)",
+      "Healthcare Assistant & Agro-processing skills"
+    ],
+    "possible_careers": [
+      "Licensed Electrician", "Industrial Fitter", "Computer Operator / Data Entry",
+      "Certified Welder", "Automotive Technician", "Solar Panel Installer",
+      "Workshop Entrepreneur", "Railway Assistant Loco Pilot (ALP)"
+    ],
+    "skills": ["Trade Equipment Handling", "Equipment Troubleshooting", "Safety Procedures", "Applied Craftsmanship"],
+    "entrance_exams": [
+      "Direct Merit-based Admission through State ITI Portals (Class 10 marks)",
+      "Central Staff Training and Research Institute (CSTARI) guidelines"
+    ],
+    "duration_info": "Typically 1 to 2 years depending on trade (NCVT / SCVT recognized)",
+    "important_to_verify": [
+      "Ensure the ITI institute is NCVT (National) or SCVT (State) recognized",
+      "Graduates can complete a 1-year National Apprenticeship Certificate (NAC)",
+      "Eligible for lucrative technical roles in Indian Railways, BHEL, NTPC, ONGC, and overseas trade contracts"
+    ],
+    "routes": [
+      {
+        "name": "Apprenticeship & Industrial Jobs",
+        "description": "ITI (1-2 yrs) → Apprenticeship (1 yr) → PSU / Manufacturing Technician"
+      },
+      {
+        "name": "Trade Self-Employment",
+        "description": "ITI Electrician / RAC / Automobile → Private Service Agency or Workshop with Mudra Loans"
+      },
+      {
+        "name": "Lateral Entry to Polytechnic",
+        "description": "2-Year ITI passed students can enter 2nd year of Polytechnic Diploma in several states"
+      }
+    ],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "sitaram-jindal-foundation"],
+    "sources": ["Directorate General of Training (DGT), Ministry of Skill Development"],
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "open-schooling-flexible-after-10",
+    "stage": "after_10",
+    "name": "Open Schooling & Flexible Education (NIOS)",
+    "stream_code": "OpenSchool",
+    "category": "Flexible Distance Education",
+    "subjects": ["Flexible choice of 5+ subjects from Science, Commerce, Humanities, or Vocational trades"],
+    "description": "Recognized, flexible distance education for students who need flexible self-paced learning due to financial, health, family, remote location, sports, or work constraints.",
+    "suitable_for": [
+      "Students who need to work while studying or support family livelihood",
+      "Facing health, geographic, or economic challenges attending daily full-time junior colleges",
+      "Athletes, artists, or self-directed learners who want custom subject combinations"
+    ],
+    "possible_courses": [
+      "NIOS Senior Secondary (Equivalent to Class 12 / Intermediate)",
+      "State Open School Society (TOSS in Telangana / APOSS in Andhra Pradesh)",
+      "Vocational combination certificates",
+      "All regular degree courses, competitive exams (JEE, NEET, CLAT) are legally accessible"
+    ],
+    "possible_careers": [
+      "All regular careers accessible after standard Class 12; recognized across India",
+      "Civil Services, Professional Degrees, Government Jobs, Private Employment"
+    ],
+    "skills": ["Self-Directed Learning", "Time Management", "Modular Exam Planning"],
+    "entrance_exams": [
+      "Open school certificates are fully recognized by AIU, MHRD, and Association of Indian Universities for JEE, NEET, CUET, and all university admissions"
+    ],
+    "duration_info": "Self-paced; registration valid for 5 years with On-Demand Examination facility",
+    "important_to_verify": [
+      "Verify that the enrollment is with NIOS (National) or recognized State Open School (e.g. TOSS)",
+      "Must choose minimum 5 subjects including at least one language for recognized certificate",
+      "Study centres (AI - Accredited Institutions) provide practical exam facilities"
+    ],
+    "routes": [
+      {
+        "name": "Self-Paced Senior Secondary",
+        "description": "NIOS Class 12 (Self-paced) → JEE / NEET / CUET / University Degree → Higher Education"
+      },
+      {
+        "name": "Vocational Dual Certification",
+        "description": "Academic subjects + Vocational trade (e.g., Data Entry, Electrical) → Fast-track jobs"
+      }
+    ],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "hdfc-parivartan-ecss"],
+    "sources": ["National Institute of Open Schooling (NIOS), Ministry of Education"],
+    "verification_status": "DEMO_DATA"
+  }
+]

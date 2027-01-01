@@ -1,0 +1,319 @@
+[
+  {
+    "id": "class10-mathematics",
+    "name": "Class 10 Mathematics",
+    "level": "class_10",
+    "stream_code": "general",
+    "category": "Foundational Quantitative Skills",
+    "overview": "Builds fundamental algebra, arithmetic, geometry, and coordinate systems essential for intermediate science and commerce streams.",
+    "units": [
+      {
+        "unit_id": "u1",
+        "name": "Algebra & Number Systems",
+        "topics": ["Real Numbers & Euclid's Lemma", "Polynomials & Factorization", "Pair of Linear Equations in Two Variables", "Quadratic Equations"],
+        "objectives": ["Solve linear equations algebraically and graphically", "Find roots of quadratic equations using factoring and formula"],
+        "summary": "Equations represent relationships between unknown quantities and real-world costs or measurements.",
+        "example": "If 2 pens and 3 notebooks cost ₹60, and 4 pens and 1 notebook cost ₹50, find the cost of each item using simultaneous linear equations.",
+        "practice_task": "Write down a linear equation to budget your weekly study notebook expenses and solve for unknown quantities."
+      },
+      {
+        "unit_id": "u2",
+        "name": "Coordinate Geometry & Trigonometry",
+        "topics": ["Distance Formula & Section Formula", "Trigonometric Ratios (sin, cos, tan)", "Trigonometric Identities", "Heights & Distances"],
+        "objectives": ["Calculate distance and midpoints on coordinate plane", "Calculate heights of trees or buildings using angle of elevation"],
+        "summary": "Trigonometry connects side lengths of right-angled triangles with angles, widely used in navigation, construction, and gaming.",
+        "example": "Standing 20 meters away from a mobile tower, the angle of elevation to the top is 45°. The height of the tower is 20 × tan(45°) = 20 meters.",
+        "practice_task": "Estimate the height of a flagpole or school building using your shadow and trigonometry ratios on a sunny morning."
+      },
+      {
+        "unit_id": "u3",
+        "name": "Geometry & Mensuration",
+        "topics": ["Similar Triangles & Pythagoras Theorem", "Circles & Tangents", "Surface Areas and Volumes of Combined Solids"],
+        "objectives": ["Apply Pythagoras theorem in everyday measurements", "Calculate water storage capacity of cylindrical and conical tanks"],
+        "summary": "Mensuration calculates perimeter, area, and 3D volumes of cylinders, cones, and spheres.",
+        "example": "A cylindrical farm well of diameter 7m and depth 20m: Volume = π × r² × h = (22/7) × (3.5)² × 20 = 770 cubic meters.",
+        "practice_task": "Calculate the volume of water stored in your home storage bucket or water tank using basic geometry measurements."
+      }
+    ],
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "class10-science",
+    "name": "Class 10 General Science",
+    "level": "class_10",
+    "stream_code": "general",
+    "category": "Physical & Life Sciences",
+    "overview": "Integrates chemical reactions, physical optics and electricity, and biological life processes in everyday human and natural environments.",
+    "units": [
+      {
+        "unit_id": "u1",
+        "name": "Chemical Reactions & Matter",
+        "topics": ["Types of Chemical Reactions", "Acids, Bases and Salts & pH Scale", "Metals and Non-metals", "Carbon and its Compounds"],
+        "objectives": ["Identify oxidation and reduction in rusting", "Understand pH scale in soil acidity and digestive health"],
+        "summary": "Chemical changes rearrange atoms to create new substances with distinct physical and chemical properties.",
+        "example": "Rusting of iron: 4Fe + 3O2 + xH2O → 2Fe2O3.xH2O (Hydrated ferric oxide), which can be prevented by painting or galvanizing with zinc.",
+        "practice_task": "Test the acidity or alkalinity of lemon juice, soap water, and baking soda using turmeric paper as a natural indicator."
+      },
+      {
+        "unit_id": "u2",
+        "name": "Electricity & Magnetism",
+        "topics": ["Electric Current & Potential Difference", "Ohm's Law (V = IR)", "Resistors in Series & Parallel", "Magnetic Effects of Electric Current"],
+        "objectives": ["Calculate electric power and monthly domestic electricity bill units", "Understand how electromagnets and electric motors work"],
+        "summary": "Current is the flow of electric charge driven by voltage potential across a circuit resistance.",
+        "example": "If an electric fan operates on 220V drawing 0.5A current: Power = V × I = 220 × 0.5 = 110 Watts. Operating 10 hours uses 1.1 kWh (units).",
+        "practice_task": "Inspect your home electricity meter and calculate how many kilowatt-hours (units) were consumed over 24 hours."
+      },
+      {
+        "unit_id": "u3",
+        "name": "Life Processes & Environment",
+        "topics": ["Nutrition in Plants & Animals", "Respiration & Aerobic vs Anaerobic", "Transportation in Human Circulatory System", "Ecosystems & Food Webs"],
+        "objectives": ["Explain photosynthesis and digestive nutrient absorption", "Understand energy pyramids and environmental conservation"],
+        "summary": "Living organisms maintain life through continuous energy conversion, circulation of nutrients, and waste excretion.",
+        "example": "Photosynthesis: 6CO2 + 6H2O + Sunlight → C6H12O6 + 6O2, converting solar energy into edible glucose for the biosphere.",
+        "practice_task": "Observe stomata in a leaf underside or record your pulse rate before and after 2 minutes of brisk spot jogging."
+      }
+    ],
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "class10-social",
+    "name": "Class 10 Social Studies",
+    "level": "class_10",
+    "stream_code": "general",
+    "category": "Society, Governance & Economy",
+    "overview": "Covers Indian constitutional framework, geographical resources, historical freedom movements, and economic development concepts.",
+    "units": [
+      {
+        "unit_id": "u1",
+        "name": "Democracy & The Constitution",
+        "topics": ["Preamble & Constitutional Values", "Federalism & Division of Powers", "Electoral Politics & Election Commission", "Social Movements"],
+        "objectives": ["Understand the fundamental rights guaranteed by Article 14-32", "Know how Gram Panchayats and state assemblies function"],
+        "summary": "The Constitution is the supreme law of India establishing democratic governance and protecting individual liberties.",
+        "example": "Universal Adult Suffrage guarantees that every Indian citizen aged 18 and above has one vote of equal value regardless of caste, gender, or wealth.",
+        "practice_task": "List the names of your local ward member, sarpanch, MLA, and MP, and identify two public amenities maintained by them."
+      },
+      {
+        "unit_id": "u2",
+        "name": "Resources, Agriculture & Geography",
+        "topics": ["Land and Soil Resources", "Water Resources & Multipurpose River Projects", "Agriculture (Kharif, Rabi, Zaid seasons)", "Minerals & Energy Resources"],
+        "objectives": ["Classify major soil types in Deccan plateau", "Identify principal food crops (paddy, wheat) and cash crops (cotton, chilli)"],
+        "summary": "Sustainable utilization of natural resources is essential for food security and industrial employment.",
+        "example": "Kharif crops (e.g. Paddy, Cotton) are sown in June with monsoon arrival and harvested in September-October.",
+        "practice_task": "Draw a seasonal agricultural calendar for your district showing sowing and harvesting months of three primary crops."
+      },
+      {
+        "unit_id": "u3",
+        "name": "Economic Development & Sectors",
+        "topics": ["Development Concepts & Per Capita Income", "Sectors of Indian Economy (Primary, Secondary, Tertiary)", "Money, Banking & Credit", "Globalization"],
+        "objectives": ["Distinguish between formal bank credit and informal moneylender debt", "Understand shifting employment from agriculture to services"],
+        "summary": "Development includes equitable health, education, and human dignity beyond purely measuring GDP numbers.",
+        "example": "A Self-Help Group (SHG) pools savings to provide low-interest loans to women members, avoiding exploitative informal moneylenders.",
+        "practice_task": "Interview a local artisan, farmer, and shopkeeper and classify each occupation into primary, secondary, or tertiary sector."
+      }
+    ],
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "class10-english",
+    "name": "Class 10 English Language & Communication",
+    "level": "class_10",
+    "stream_code": "general",
+    "category": "Language & Communication",
+    "overview": "Builds reading comprehension, practical grammar, letter writing, and professional communication skills required for higher education.",
+    "units": [
+      {
+        "unit_id": "u1",
+        "name": "Functional Grammar & Syntax",
+        "topics": ["Tenses & Subject-Verb Agreement", "Active and Passive Voice", "Direct and Indirect Speech", "Prepositions & Articles"],
+        "objectives": ["Construct error-free sentences in present, past, and future tenses", "Convert spoken conversation into reported indirect speech"],
+        "summary": "Mastering grammar rules ensures that your written assignments and professional letters are clear and persuasive.",
+        "example": "Active: 'The principal awarded the scholarship.' → Passive: 'The scholarship was awarded by the principal.'",
+        "practice_task": "Write five sentences in present perfect tense describing tasks you have completed today."
+      },
+      {
+        "unit_id": "u2",
+        "name": "Writing Skills & Correspondence",
+        "topics": ["Formal Letter to Authorities / Principal", "Application for Fee Concession / Bonafide", "Essay Writing & Paragraph Expansion", "Notice Writing"],
+        "objectives": ["Format formal letters with correct salutation, subject line, and signature", "Draft concise notices for school bulletin boards"],
+        "summary": "Formal correspondence follows standardized professional formats used across government offices and colleges.",
+        "example": "Subject line: 'Application for issuance of Study & Bonafide Certificate - Reg.' stating roll number, academic year, and specific purpose.",
+        "practice_task": "Draft a formal application letter to your college principal requesting fee reimbursement verification."
+      }
+    ],
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "mpc-mathematics",
+    "name": "Intermediate MPC Mathematics",
+    "level": "intermediate",
+    "stream_code": "MPC",
+    "category": "Higher Analytical Mathematics",
+    "overview": "Advanced mathematical foundations covering calculus, matrices, vectors, and coordinate geometry for engineering and technology aspirants.",
+    "units": [
+      {
+        "unit_id": "u1",
+        "name": "Matrices & Determinants",
+        "topics": ["Types of Matrices & Operations", "Determinants & Properties", "Inverse of Matrix & Cramer's Rule", "Rank of Matrix"],
+        "objectives": ["Solve systems of linear equations with multiple variables using matrices", "Apply matrices in computer graphics transformations"],
+        "summary": "Matrices organize multi-dimensional data and represent linear transformations used in engineering physics and software games.",
+        "example": "Finding the determinant of a 2x2 matrix |[a, b], [c, d]| = ad - bc. If determinant ≠ 0, unique solution exists.",
+        "practice_task": "Represent three simultaneous daily expenditure equations as a matrix equation AX = B and solve using Cramer's rule."
+      },
+      {
+        "unit_id": "u2",
+        "name": "Differential Calculus",
+        "topics": ["Limits, Continuity & Differentiability", "Derivatives of Algebraic & Trig Functions", "Chain Rule & Product Rule", "Applications of Derivatives (Maxima & Minima)"],
+        "objectives": ["Compute instantaneous rates of change in velocity and acceleration", "Determine maximum and minimum points of practical cost curves"],
+        "summary": "Calculus measures how one quantity continuously changes in response to another, central to all engineering physics.",
+        "example": "Derivative of position s(t) = 5t² + 2t with respect to time gives velocity v(t) = ds/dt = 10t + 2.",
+        "practice_task": "Find the dimensions of a rectangular solar plot with fixed perimeter 40m that maximizes its surface area using calculus."
+      }
+    ],
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "mpc-physics",
+    "name": "Intermediate MPC Physics",
+    "level": "intermediate",
+    "stream_code": "MPC",
+    "category": "Physical Mechanics & Energy",
+    "overview": "Fundamental laws governing mechanical motion, energy conservation, thermodynamics, and electromagnetism.",
+    "units": [
+      {
+        "unit_id": "u1",
+        "name": "Mechanics & Laws of Motion",
+        "topics": ["Kinematics in 1D & 2D (Projectile Motion)", "Newton's Laws of Motion & Friction", "Work, Energy and Power", "Collisions & Conservation of Momentum"],
+        "objectives": ["Calculate range and trajectory of projectiles", "Apply conservation of mechanical energy in oscillating and moving bodies"],
+        "summary": "Newtonian mechanics governs macroscopic mechanical forces, friction, rocket propulsion, and vehicular motion.",
+        "example": "A ball thrown at angle θ with velocity u reaches maximum range R = (u² sin 2θ) / g at θ = 45°.",
+        "practice_task": "Measure the time a small stone takes to drop from a 2-meter height and calculate local acceleration due to gravity using s = 0.5gt²."
+      },
+      {
+        "unit_id": "u2",
+        "name": "Thermodynamics & Heat Transfer",
+        "topics": ["Thermal Properties of Matter", "First Law of Thermodynamics (ΔQ = ΔU + ΔW)", "Heat Engines & Second Law", "Carnot Engine Efficiency"],
+        "objectives": ["Understand heat transfer via conduction, convection, and radiation", "Analyze thermodynamic efficiency limits of internal combustion engines"],
+        "summary": "Thermodynamics describes how thermal energy transfers into mechanical work in engines, refrigerators, and power plants.",
+        "example": "First law: Heat added to a gas equals increase in internal energy plus work done by the expanding gas on the piston.",
+        "practice_task": "Explain why earthen pots (matkas) cool drinking water naturally in summer using evaporative cooling principles."
+      }
+    ],
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "mpc-chemistry",
+    "name": "Intermediate MPC Chemistry",
+    "level": "intermediate",
+    "stream_code": "MPC",
+    "category": "Chemical Structure & Bonding",
+    "overview": "Atomic orbitals, periodic trends, chemical thermodynamics, and introductory organic reaction mechanisms.",
+    "units": [
+      {
+        "unit_id": "u1",
+        "name": "Atomic Structure & Periodic Trends",
+        "topics": ["Bohr's Model & Quantum Numbers (n, l, m, s)", "Electronic Configurations (Aufbau & Pauli)", "Periodic Trends in Ionization Enthalpy & Electronegativity"],
+        "objectives": ["Write orbital electron configurations for first 30 elements", "Predict chemical reactivity from periodic table positioning"],
+        "summary": "Electrons in discrete quantum orbitals determine the valence, chemical bonds, and optical spectra of elements.",
+        "example": "Sodium (Z=11): 1s² 2s² 2p⁶ 3s¹ easily loses its single 3s electron to form a stable Na+ cation with neon configuration.",
+        "practice_task": "Draw the Bohr orbital diagram and electron configuration for Oxygen (Z=8) and Chlorine (Z=17)."
+      },
+      {
+        "unit_id": "u2",
+        "name": "Chemical Bonding & Molecular Structure",
+        "topics": ["Ionic vs Covalent Bonding", "Lewis Dot Structures", "VSEPR Theory & Molecular Shapes", "Hybridization (sp, sp2, sp3)"],
+        "objectives": ["Determine 3D molecular geometry of water, methane, and carbon dioxide", "Understand hydrogen bonding in DNA and water anomalies"],
+        "summary": "Atoms bond by transferring or sharing valence electrons to achieve stable octet noble gas configurations.",
+        "example": "Methane (CH4) has sp³ hybridization resulting in a symmetrical tetrahedral geometry with bond angle 109.5°.",
+        "practice_task": "Build 3D models of methane (CH4) and water (H2O) using clay/dough and toothpicks to visualize bond angles."
+      }
+    ],
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "bipc-biology",
+    "name": "Intermediate BiPC Biology",
+    "level": "intermediate",
+    "stream_code": "BiPC",
+    "category": "Life Sciences & Human Biology",
+    "overview": "Detailed study of cellular biology, genetics, human anatomy, physiology, and ecological biodiversity.",
+    "units": [
+      {
+        "unit_id": "u1",
+        "name": "Cell Biology & Genetics",
+        "topics": ["Cell Structure & Organelles", "Mitosis and Meiosis Cell Division", "Mendelian Genetics & Inheritance Laws", "Structure of DNA & RNA"],
+        "objectives": ["Differentiate between mitosis growth division and meiosis germ cell division", "Trace monohybrid genetic crosses and dominant/recessive traits"],
+        "summary": "The cell is the structural unit of life; genetic codes stored in DNA sequence guide development and inheritance.",
+        "example": "Crossing pure tall (TT) and pure dwarf (tt) pea plants yields 100% tall offspring (Tt) in F1 generation due to dominance.",
+        "practice_task": "Create a Punnett square predicting eye color or blood group probabilities between parents."
+      },
+      {
+        "unit_id": "u2",
+        "name": "Human Physiology & Organ Systems",
+        "topics": ["Digestive System & Enzyme Action", "Circulatory System & Cardiac Cycle", "Excretory System & Nephron Function", "Neural Control & Endocrine Hormones"],
+        "objectives": ["Explain blood filtration mechanism in kidney nephrons", "Understand hormonal regulation of blood sugar by insulin and glucagon"],
+        "summary": "Organ systems coordinate through neuro-endocrine feedback loops to maintain physiological homeostasis.",
+        "example": "The human heart pumps oxygenated blood through systemic circulation via the left ventricle aorta at systolic pressure ~120 mm Hg.",
+        "practice_task": "Draw and label a nephron with Bowman's capsule, Glomerulus, and collecting duct."
+      }
+    ],
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "mec-economics",
+    "name": "Intermediate MEC Economics",
+    "level": "intermediate",
+    "stream_code": "MEC",
+    "category": "Commercial Economics & Markets",
+    "overview": "Microeconomic consumer behaviors, market pricing, macroeconomic indicators, and banking systems.",
+    "units": [
+      {
+        "unit_id": "u1",
+        "name": "Microeconomics & Market Mechanisms",
+        "topics": ["Law of Demand & Elasticity", "Consumer Utility & Indifference Curves", "Cost and Revenue Curves", "Market Structures (Monopoly, Perfect Competition)"],
+        "objectives": ["Calculate price elasticity of demand", "Understand market equilibrium where demand curve intersects supply curve"],
+        "summary": "Microeconomics analyzes how individual consumers and firms allocate scarce resources to maximize satisfaction and profits.",
+        "example": "If price of onions rises by 20% and demand falls by 10%, price elasticity = -10% / 20% = -0.5 (inelastic demand).",
+        "practice_task": "Survey your local market for five commodities and identify whether their demand is price elastic or inelastic."
+      },
+      {
+        "unit_id": "u2",
+        "name": "Macroeconomics & Monetary Policy",
+        "topics": ["Gross Domestic Product (GDP) & National Income", "Inflation & Consumer Price Index (CPI)", "Central Banking & RBI Monetary Policy", "Government Budgets & Fiscal Deficit"],
+        "objectives": ["Understand how Reserve Bank of India controls inflation using Repo Rate", "Differentiate revenue expenditure from capital infrastructure investment"],
+        "summary": "Macroeconomics evaluates aggregate national indicators including employment, price stability, and economic growth.",
+        "example": "When inflation rises, the RBI increases the repo rate, making borrowing costlier and reducing excess money supply in circulation.",
+        "practice_task": "Read the latest RBI monetary policy announcement and explain what the current repo rate is in your own words."
+      }
+    ],
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "cec-civics",
+    "name": "Intermediate CEC Civics & Governance",
+    "level": "intermediate",
+    "stream_code": "CEC",
+    "category": "Political Science & Public Systems",
+    "overview": "Constitutional law, democratic structures, public administration, and human rights frameworks.",
+    "units": [
+      {
+        "unit_id": "u1",
+        "name": "The Indian State & Constitution",
+        "topics": ["Salient Features of Indian Constitution", "Fundamental Rights & Directive Principles", "Union Executive (President, Prime Minister)", "Parliamentary System & Lawmaking"],
+        "objectives": ["Understand how bills become laws through Lok Sabha and Rajya Sabha", "Analyze the role of independent Judiciary in constitutional review"],
+        "summary": "Civics examines the rights and duties of citizens and the balance of powers between Legislature, Executive, and Judiciary.",
+        "example": "The Supreme Court acts as the guardian of Fundamental Rights through writ petitions under Article 32 (Habeas Corpus, Mandamus, Quo Warranto).",
+        "practice_task": "Create a diagram illustrating the journey of a bill from introduction in parliament to Presidential assent."
+      },
+      {
+        "unit_id": "u2",
+        "name": "Local Self-Government & Public Administration",
+        "topics": ["73rd and 74th Constitutional Amendments", "Panchayati Raj Three-Tier System", "Municipal Corporations & Urban Governance", "Right to Information (RTI) Act"],
+        "objectives": ["Explain decentralization of power to Gram Panchayats", "Draft an RTI application requesting public expenditure information"],
+        "summary": "Decentralized governance empowers local communities to manage rural drinking water, sanitation, and school facilities directly.",
+        "example": "Gram Sabha gives all registered village voters the legal power to review development projects and social audit expenditure.",
+        "practice_task": "Draft a mock Right to Information (RTI) application seeking information on road repair tenders in your locality."
+      }
+    ],
+    "verification_status": "DEMO_DATA"
+  }
+]

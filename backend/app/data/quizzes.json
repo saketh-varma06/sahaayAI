@@ -1,0 +1,633 @@
+[
+  {
+    "id": "q-m10-001",
+    "subject_id": "class10-mathematics",
+    "subject_name": "Class 10 Mathematics",
+    "level": "class_10",
+    "question": "What is the value of x in the linear equation: 2x + 4 = 10?",
+    "options": ["2", "3", "4", "5"],
+    "correct_answer": "3",
+    "explanation": "Subtract 4 from both sides: 2x = 6. Divide both sides by 2: x = 3.",
+    "topic": "Linear Equations",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "2x + 4 = 10 అనే సరళ సమీకరణంలో x విలువ ఎంత?",
+        "options": ["2", "3", "4", "5"]
+      },
+      "hi": {
+        "question": "2x + 4 = 10 रैखिक समीकरण में x का मान क्या है?",
+        "options": ["2", "3", "4", "5"]
+      }
+    }
+  },
+  {
+    "id": "q-m10-002",
+    "subject_id": "class10-mathematics",
+    "subject_name": "Class 10 Mathematics",
+    "level": "class_10",
+    "question": "If the discriminant b² - 4ac of a quadratic equation is greater than zero, what is the nature of its roots?",
+    "options": ["Real and distinct", "Real and equal", "No real roots", "Undefined"],
+    "correct_answer": "Real and distinct",
+    "explanation": "When b² - 4ac > 0, the quadratic equation has two real and distinct roots.",
+    "topic": "Quadratic Equations",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "ఒక వర్గ సమీకరణంలో విచక్షణ b² - 4ac > 0 అయితే, మూలాలు ఎలా ఉంటాయి?",
+        "options": ["వాస్తవాలు మరియు విభిన్నాలు", "వాస్తవాలు మరియు సమానాలు", "వాస్తవ మూలాలు లేవు", "నిర్వచించబడలేదు"]
+      },
+      "hi": {
+        "question": "यदि द्विघात समीकरण में विविक्तकर b² - 4ac > 0 हो, तो मूलों की प्रकृति क्या होगी?",
+        "options": ["वास्तविक और असमान", "वास्तविक और समान", "कोई वास्तविक मूल नहीं", "अपरिभाषित"]
+      }
+    }
+  },
+  {
+    "id": "q-m10-003",
+    "subject_id": "class10-mathematics",
+    "subject_name": "Class 10 Mathematics",
+    "level": "class_10",
+    "question": "What is the value of sin(30°) + cos(60°)?",
+    "options": ["0.5", "1.0", "1.5", "0"],
+    "correct_answer": "1.0",
+    "explanation": "sin(30°) = 1/2 and cos(60°) = 1/2. Adding them: 1/2 + 1/2 = 1.",
+    "topic": "Trigonometry",
+    "difficulty": "intermediate",
+    "translations": {
+      "te": {
+        "question": "sin(30°) + cos(60°) విలువ ఎంత?",
+        "options": ["0.5", "1.0", "1.5", "0"]
+      },
+      "hi": {
+        "question": "sin(30°) + cos(60°) का मान क्या है?",
+        "options": ["0.5", "1.0", "1.5", "0"]
+      }
+    }
+  },
+  {
+    "id": "q-m10-004",
+    "subject_id": "class10-mathematics",
+    "subject_name": "Class 10 Mathematics",
+    "level": "class_10",
+    "question": "What is the distance between the points (0, 0) and (3, 4)?",
+    "options": ["3", "4", "5", "7"],
+    "correct_answer": "5",
+    "explanation": "Distance formula = √((3-0)² + (4-0)²) = √(9 + 16) = √25 = 5.",
+    "topic": "Coordinate Geometry",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "(0, 0) మరియు (3, 4) బిందువుల మధ్య దూరం ఎంత?",
+        "options": ["3", "4", "5", "7"]
+      },
+      "hi": {
+        "question": "बिंदुओं (0, 0) और (3, 4) के बीच की दूरी क्या है?",
+        "options": ["3", "4", "5", "7"]
+      }
+    }
+  },
+  {
+    "id": "q-m10-005",
+    "subject_id": "class10-mathematics",
+    "subject_name": "Class 10 Mathematics",
+    "level": "class_10",
+    "question": "What is the formula for the volume of a right circular cylinder?",
+    "options": ["πr²h", "2πrh", "4/3 πr³", "1/3 πr²h"],
+    "correct_answer": "πr²h",
+    "explanation": "Volume of a cylinder is base area times height: V = πr²h.",
+    "topic": "Mensuration",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "వృత్తాకార స్థూపం యొక్క ఘనపరిమాణ సూత్రం ఏమిటి?",
+        "options": ["πr²h", "2πrh", "4/3 πr³", "1/3 πr²h"]
+      },
+      "hi": {
+        "question": "एक लम्ब वृत्तीय बेलन के आयतन का सूत्र क्या है?",
+        "options": ["πr²h", "2πrh", "4/3 πr³", "1/3 πr²h"]
+      }
+    }
+  },
+  {
+    "id": "q-m10-006",
+    "subject_id": "class10-mathematics",
+    "subject_name": "Class 10 Mathematics",
+    "level": "class_10",
+    "question": "In an Arithmetic Progression (AP) with first term a = 2 and common difference d = 3, what is the 10th term?",
+    "options": ["27", "29", "31", "33"],
+    "correct_answer": "29",
+    "explanation": "Formula: a_n = a + (n - 1)d. For 10th term: 2 + (9 × 3) = 2 + 27 = 29.",
+    "topic": "Arithmetic Progressions",
+    "difficulty": "intermediate",
+    "translations": {
+      "te": {
+        "question": "మొదటి పదం a = 2 మరియు సామాన్య భేదం d = 3 కలిగిన అంకశ్రేఢిలో 10వ పదం ఎంత?",
+        "options": ["27", "29", "31", "33"]
+      },
+      "hi": {
+        "question": "समानांतर श्रेणी (AP) में पहला पद a = 2 और सार्व अंतर d = 3 है, तो 10वां पद क्या होगा?",
+        "options": ["27", "29", "31", "33"]
+      }
+    }
+  },
+  {
+    "id": "q-m10-007",
+    "subject_id": "class10-mathematics",
+    "subject_name": "Class 10 Mathematics",
+    "level": "class_10",
+    "question": "What is the HCF of 24 and 36 using prime factorization?",
+    "options": ["6", "12", "18", "72"],
+    "correct_answer": "12",
+    "explanation": "24 = 2³ × 3, 36 = 2² × 3². HCF = 2² × 3 = 12.",
+    "topic": "Real Numbers",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "24 మరియు 36 ల గసాభా (HCF) ఎంత?",
+        "options": ["6", "12", "18", "72"]
+      },
+      "hi": {
+        "question": "24 और 36 का महत्तम समापवर्तक (HCF) क्या है?",
+        "options": ["6", "12", "18", "72"]
+      }
+    }
+  },
+  {
+    "id": "q-m10-008",
+    "subject_id": "class10-mathematics",
+    "subject_name": "Class 10 Mathematics",
+    "level": "class_10",
+    "question": "True or False: The probability of an impossible event is always 0.",
+    "options": ["True", "False"],
+    "correct_answer": "True",
+    "explanation": "By definition in probability theory, an event that cannot occur has probability 0.",
+    "topic": "Probability",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "నిజం లేదా అబద్ధం: అసంభవ సంఘటన యొక్క సంభావ్యత ఎల్లప్పుడూ 0.",
+        "options": ["నిజం", "అబద్ధం"]
+      },
+      "hi": {
+        "question": "सत्य या असत्य: एक असंभव घटना की प्रायिकता हमेशा 0 होती है।",
+        "options": ["सत्य", "असत्य"]
+      }
+    }
+  },
+  {
+    "id": "q-s10-001",
+    "subject_id": "class10-science",
+    "subject_name": "Class 10 General Science",
+    "level": "class_10",
+    "question": "According to Ohm's Law, what is the mathematical relationship between Voltage (V), Current (I), and Resistance (R)?",
+    "options": ["V = I / R", "V = I × R", "I = V × R", "R = V × I"],
+    "correct_answer": "V = I × R",
+    "explanation": "Ohm's law states that potential difference V is directly proportional to current I: V = IR.",
+    "topic": "Electricity",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "ఓమ్ నియమం ప్రకారం, వోల్టేజ్ (V), విద్యుత్ ప్రవాహం (I), మరియు నిరోధం (R) మధ్య సంబంధం ఏమిటి?",
+        "options": ["V = I / R", "V = I × R", "I = V × R", "R = V × I"]
+      },
+      "hi": {
+        "question": "ओम के नियम के अनुसार, वोल्टेज (V), धारा (I), और प्रतिरोध (R) में क्या संबंध है?",
+        "options": ["V = I / R", "V = I × R", "I = V × R", "R = V × I"]
+      }
+    }
+  },
+  {
+    "id": "q-s10-002",
+    "subject_id": "class10-science",
+    "subject_name": "Class 10 General Science",
+    "level": "class_10",
+    "question": "What is the pH value of pure distilled water at 25°C?",
+    "options": ["0", "7", "10", "14"],
+    "correct_answer": "7",
+    "explanation": "Neutral solutions such as pure water have a neutral pH of exactly 7.",
+    "topic": "Acids, Bases & Salts",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "స్వచ్ఛమైన నీటి pH విలువ ఎంత?",
+        "options": ["0", "7", "10", "14"]
+      },
+      "hi": {
+        "question": "शुद्ध आसुत जल का pH मान क्या होता है?",
+        "options": ["0", "7", "10", "14"]
+      }
+    }
+  },
+  {
+    "id": "q-s10-003",
+    "subject_id": "class10-science",
+    "subject_name": "Class 10 General Science",
+    "level": "class_10",
+    "question": "Which organelle is known as the 'powerhouse of the cell' for synthesizing ATP?",
+    "options": ["Ribosome", "Mitochondria", "Golgi apparatus", "Nucleus"],
+    "correct_answer": "Mitochondria",
+    "explanation": "Mitochondria carry out cellular respiration and produce ATP (Adenosine Triphosphate), the cell's energy currency.",
+    "topic": "Life Processes",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "కణంలో ATP ను ఉత్పత్తి చేసే 'కణ శక్త్యాగారాలు' అని వేటిని పిలుస్తారు?",
+        "options": ["రైబోజోములు", "మైటోకాండ్రియా", "గాల్జీ సంక్లిష్టం", "కేంద్రకం"]
+      },
+      "hi": {
+        "question": "कोशिका का 'ऊर्जा गृह' (पावरहाउस) किसे कहा जाता है?",
+        "options": ["राइबोसोम", "माइटोकॉन्ड्रिया", "गॉल्जी काय", "केन्द्रक"]
+      }
+    }
+  },
+  {
+    "id": "q-s10-004",
+    "subject_id": "class10-science",
+    "subject_name": "Class 10 General Science",
+    "level": "class_10",
+    "question": "Which type of mirror is commonly used as a rear-view mirror in vehicles to give a wide field of view?",
+    "options": ["Concave mirror", "Convex mirror", "Plane mirror", "Parabolic mirror"],
+    "correct_answer": "Convex mirror",
+    "explanation": "Convex mirrors always form diminished, erect virtual images and provide a wider field of view for drivers.",
+    "topic": "Light - Reflection & Refraction",
+    "difficulty": "intermediate",
+    "translations": {
+      "te": {
+        "question": "వాహనాల్లో వెనుక దృశ్యాన్ని చూడటానికి ఏ రకమైన అద్దం ఉపయోగిస్తారు?",
+        "options": ["పుటాకార దర్పణం", "కుంభాకార దర్పణం", "సమతల దర్పణం", "పారాబొలిక్ దర్పణం"]
+      },
+      "hi": {
+        "question": "वाहनों में पीछे का दृश्य देखने के लिए किस दर्पण का उपयोग किया जाता है?",
+        "options": ["अवतल दर्पण", "उत्तल दर्पण", "समतल दर्पण", "परवलयिक दर्पण"]
+      }
+    }
+  },
+  {
+    "id": "q-s10-005",
+    "subject_id": "class10-science",
+    "subject_name": "Class 10 General Science",
+    "level": "class_10",
+    "question": "What gas is released when a metal reacts with dilute hydrochloric acid?",
+    "options": ["Oxygen", "Carbon dioxide", "Hydrogen", "Nitrogen"],
+    "correct_answer": "Hydrogen",
+    "explanation": "Metals react with dilute acids to produce metal salts and liberate Hydrogen gas (H2): Zn + 2HCl → ZnCl2 + H2.",
+    "topic": "Chemical Reactions",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "లోహాలు హైడ్రోక్లోరిక్ ఆమ్లంతో చర్య జరిపినప్పుడు ఏ వాయువు వెలువడుతుంది?",
+        "options": ["ఆక్సిజన్", "కార్బన్ డయాక్సైడ్", "హైడ్రోజన్", "నైట్రోజన్"]
+      },
+      "hi": {
+        "question": "धातुएं तनु हाइड्रोक्लोरिक अम्ल के साथ अभिक्रिया करने पर कौन सी गैस मुक्त करती हैं?",
+        "options": ["ऑक्सीजन", "कार्बन डाइऑक्साइड", "हाइड्रोजन", "नाइट्रोजन"]
+      }
+    }
+  },
+  {
+    "id": "q-s10-006",
+    "subject_id": "class10-science",
+    "subject_name": "Class 10 General Science",
+    "level": "class_10",
+    "question": "What is the green pigment in plant leaves that absorbs sunlight for photosynthesis?",
+    "options": ["Hemoglobin", "Chlorophyll", "Carotene", "Anthocyanin"],
+    "correct_answer": "Chlorophyll",
+    "explanation": "Chlorophyll inside chloroplasts captures photon energy from sunlight to drive photosynthesis.",
+    "topic": "Life Processes",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "మొక్కల ఆకులలో కిరణజన్య సంయోగక్రియకు కాంతిని గ్రహించే ఆకుపచ్చ వర్ణద్రవ్యం ఏది?",
+        "options": ["హిమోగ్లోబిన్", "క్లోరోఫిల్ (పత్రహరితం)", "కెరోటిన్", "ఆంథోసైనిన్"]
+      },
+      "hi": {
+        "question": "पौधों की पत्तियों में प्रकाश संश्लेषण के लिए सूर्य का प्रकाश अवशोषित करने वाला हरा वर्णक कौन सा है?",
+        "options": ["हीमोग्लोबिन", "क्लोरोफिल (पर्णहरित)", "कैरोटीन", "एंथोसायनिन"]
+      }
+    }
+  },
+  {
+    "id": "q-s10-007",
+    "subject_id": "class10-science",
+    "subject_name": "Class 10 General Science",
+    "level": "class_10",
+    "question": "What is the commercial unit of electrical energy consumed in domestic households?",
+    "options": ["Joule", "Watt", "Kilowatt-hour (kWh)", "Ampere"],
+    "correct_answer": "Kilowatt-hour (kWh)",
+    "explanation": "1 commercial unit of electricity = 1 kilowatt-hour (kWh) = 3.6 × 10⁶ Joules.",
+    "topic": "Electricity",
+    "difficulty": "intermediate",
+    "translations": {
+      "te": {
+        "question": "గృహాలలో విద్యుత్ వినియోగాన్ని కొలిచే వాణిజ్య ప్రమాణం ఏది?",
+        "options": ["జౌల్", "వాట్", "కిలోవాట్-అవర్ (kWh)", "ఆంపియర్"]
+      },
+      "hi": {
+        "question": "घरों में विद्युत ऊर्जा खपत की व्यावसायिक इकाई क्या है?",
+        "options": ["जूल", "वाट", "किलोवाट-घंटा (kWh)", "एम्पीयर"]
+      }
+    }
+  },
+  {
+    "id": "q-s10-008",
+    "subject_id": "class10-science",
+    "subject_name": "Class 10 General Science",
+    "level": "class_10",
+    "question": "Which of the following is an example of an exothermic chemical reaction?",
+    "options": ["Photosynthesis", "Respiration", "Evaporation of water", "Melting of ice"],
+    "correct_answer": "Respiration",
+    "explanation": "Respiration breaks down glucose with oxygen, releasing heat energy, making it an exothermic reaction.",
+    "topic": "Chemical Reactions",
+    "difficulty": "intermediate",
+    "translations": {
+      "te": {
+        "question": "కింది వాటిలో ఉష్ణమోచక రసాయన చర్యకు ఉదాహరణ ఏది?",
+        "options": ["కిరణజన్య సంయోగక్రియ", "శ్వాసక్రియ", "నీటి భాష్పీభవనం", "మంచు కరగడం"]
+      },
+      "hi": {
+        "question": "निम्नलिखित में से ऊष्माक्षेपी रासायनिक अभिक्रिया का उदाहरण कौन सा है?",
+        "options": ["प्रकाश संश्लेषण", "श्वसन", "जल का वाष्पीकरण", "बर्फ का पिघलना"]
+      }
+    }
+  },
+  {
+    "id": "q-soc-001",
+    "subject_id": "class10-social",
+    "subject_name": "Class 10 Social Studies",
+    "level": "class_10",
+    "question": "At what age do Indian citizens acquire Universal Adult Franchise (the legal right to vote)?",
+    "options": ["16 years", "18 years", "21 years", "25 years"],
+    "correct_answer": "18 years",
+    "explanation": "The 61st Constitutional Amendment lowered the voting age from 21 to 18 years for all citizens.",
+    "topic": "Democracy & Elections",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "భారతీయ పౌరులకు సార్వత్రిక వయోజన ఓటు హక్కు ఏ వయస్సులో లభిస్తుంది?",
+        "options": ["16 సంవత్సరాలు", "18 సంవత్సరాలు", "21 సంవత్సరాలు", "25 సంవత్సరాలు"]
+      },
+      "hi": {
+        "question": "भारतीय नागरिकों को सार्वभौमिक वयस्क मताधिकार किस आयु में प्राप्त होता है?",
+        "options": ["16 वर्ष", "18 वर्ष", "21 वर्ष", "25 वर्ष"]
+      }
+    }
+  },
+  {
+    "id": "q-soc-002",
+    "subject_id": "class10-social",
+    "subject_name": "Class 10 Social Studies",
+    "level": "class_10",
+    "question": "Which sector of the economy includes agriculture, forestry, animal husbandry, and fishing?",
+    "options": ["Primary Sector", "Secondary Sector", "Tertiary Sector", "Quaternary Sector"],
+    "correct_answer": "Primary Sector",
+    "explanation": "The Primary sector involves direct extraction and harvesting of natural resources.",
+    "topic": "Economic Sectors",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "వ్యవసాయం, అటవీ సంపద, పశుపోషణ ఏ ఆర్థిక రంగానికి చెందినవి?",
+        "options": ["ప్రాథమిక రంగం", "ద్వితీయ రంగం", "సేవా రంగం (తృతీయ)", "చతుర్థ రంగం"]
+      },
+      "hi": {
+        "question": "कृषि, वानिकी और पशुपालन अर्थव्यवस्था के किस क्षेत्र में आते हैं?",
+        "options": ["प्राथमिक क्षेत्र", "द्वितीयक क्षेत्र", "तृतीयक क्षेत्र", "चतुर्थक क्षेत्र"]
+      }
+    }
+  },
+  {
+    "id": "q-soc-003",
+    "subject_id": "class10-social",
+    "subject_name": "Class 10 Social Studies",
+    "level": "class_10",
+    "question": "Who was the Chairman of the Drafting Committee of the Indian Constitution?",
+    "options": ["Mahatma Gandhi", "Dr. B.R. Ambedkar", "Jawaharlal Nehru", "Sardar Vallabhbhai Patel"],
+    "correct_answer": "Dr. B.R. Ambedkar",
+    "explanation": "Dr. Bhimrao Ramji Ambedkar served as the Chairman of the Drafting Committee.",
+    "topic": "Indian Constitution",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "భారత రాజ్యాంగ ముసాయిదా కమిటీ చైర్మన్ ఎవరు?",
+        "options": ["మహాత్మా గాంధీ", "డాక్టర్ బి.ఆర్. అంబేద్కర్", "జవహర్‌లాల్ నెహ్రూ", "సర్దార్ వల్లభ్‌భాయ్ పటేల్"]
+      },
+      "hi": {
+        "question": "भारतीय संविधान की प्रारूप समिति के अध्यक्ष कौन थे?",
+        "options": ["महात्मा गांधी", "डॉ. बी.आर. अम्बेडकर", "जवाहरलाल नेहरू", "सरदार वल्लभभाई पटेल"]
+      }
+    }
+  },
+  {
+    "id": "q-soc-004",
+    "subject_id": "class10-social",
+    "subject_name": "Class 10 Social Studies",
+    "level": "class_10",
+    "question": "Which soil type covers most of the Deccan plateau and is ideal for cotton cultivation?",
+    "options": ["Alluvial Soil", "Black Soil (Regur)", "Red Soil", "Laterite Soil"],
+    "correct_answer": "Black Soil (Regur)",
+    "explanation": "Black soil has high clay content and water retention, making it ideally suited for cotton crops.",
+    "topic": "Soil & Agriculture",
+    "difficulty": "intermediate",
+    "translations": {
+      "te": {
+        "question": "దక్కన్ పీఠభూమిలో విస్తరించి పత్తి పంటకు అత్యంత అనువైన నేలలు ఏవి?",
+        "options": ["ఒండ్రు నేలలు", "నల్లరేగడి నేలలు", "ఎర్ర నేలలు", "లాటరైట్ నేలలు"]
+      },
+      "hi": {
+        "question": "दक्कन के पठार में कपास की खेती के लिए सबसे उपयुक्त मिट्टी कौन सी है?",
+        "options": ["जलोढ़ मिट्टी", "काली मिट्टी (रेगुर)", "लाल मिट्टी", "लैटेराइट मिट्टी"]
+      }
+    }
+  },
+  {
+    "id": "q-eng-001",
+    "subject_id": "class10-english",
+    "subject_name": "Class 10 English",
+    "level": "class_10",
+    "question": "Choose the correct preposition: 'She has been studying in this college _____ 2024.'",
+    "options": ["for", "since", "from", "at"],
+    "correct_answer": "since",
+    "explanation": "'Since' is used to denote a specific point of starting time in the past.",
+    "topic": "Grammar - Prepositions",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "సరైన విభక్తి (Preposition) ని ఎంచుకోండి: 'She has been studying in this college _____ 2024.'",
+        "options": ["for", "since", "from", "at"]
+      },
+      "hi": {
+        "question": "उचित Preposition चुनें: 'She has been studying in this college _____ 2024.'",
+        "options": ["for", "since", "from", "at"]
+      }
+    }
+  },
+  {
+    "id": "q-eng-002",
+    "subject_id": "class10-english",
+    "subject_name": "Class 10 English",
+    "level": "class_10",
+    "question": "What is the passive voice of: 'The teacher praised Ananya'?",
+    "options": [
+      "Ananya praised the teacher.",
+      "Ananya was praised by the teacher.",
+      "Ananya is praised by the teacher.",
+      "Ananya has been praised."
+    ],
+    "correct_answer": "Ananya was praised by the teacher.",
+    "explanation": "Past simple active ('praised') changes to 'was/were + past participle' in passive voice.",
+    "topic": "Active & Passive Voice",
+    "difficulty": "intermediate",
+    "translations": {
+      "te": {
+        "question": "'The teacher praised Ananya' అనే వాక్యానికి కర్మణి ప్రయోగం (Passive Voice) ఏది?",
+        "options": [
+          "Ananya praised the teacher.",
+          "Ananya was praised by the teacher.",
+          "Ananya is praised by the teacher.",
+          "Ananya has been praised."
+        ]
+      },
+      "hi": {
+        "question": "'The teacher praised Ananya' का कर्मवाच्य (Passive Voice) क्या होगा?",
+        "options": [
+          "Ananya praised the teacher.",
+          "Ananya was praised by the teacher.",
+          "Ananya is praised by the teacher.",
+          "Ananya has been praised."
+        ]
+      }
+    }
+  },
+  {
+    "id": "q-mpc-m-001",
+    "subject_id": "mpc-mathematics",
+    "subject_name": "Intermediate MPC Mathematics",
+    "level": "intermediate",
+    "question": "What is the derivative of f(x) = x³ with respect to x?",
+    "options": ["3x²", "3x", "x² / 3", "x⁴ / 4"],
+    "correct_answer": "3x²",
+    "explanation": "Power rule of differentiation: d/dx(x^n) = n × x^(n-1). For x³: 3x².",
+    "topic": "Differential Calculus",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "f(x) = x³ యొక్క అవకలనం (Derivative) ఏమిటి?",
+        "options": ["3x²", "3x", "x² / 3", "x⁴ / 4"]
+      },
+      "hi": {
+        "question": "f(x) = x³ का अवकलज (Derivative) क्या है?",
+        "options": ["3x²", "3x", "x² / 3", "x⁴ / 4"]
+      }
+    }
+  },
+  {
+    "id": "q-mpc-p-001",
+    "subject_id": "mpc-physics",
+    "subject_name": "Intermediate MPC Physics",
+    "level": "intermediate",
+    "question": "At what launch angle θ is the horizontal range of a projectile maximum (neglecting air resistance)?",
+    "options": ["30°", "45°", "60°", "90°"],
+    "correct_answer": "45°",
+    "explanation": "Horizontal range R = (u² sin 2θ) / g. sin 2θ reaches maximum value 1 when 2θ = 90°, so θ = 45°.",
+    "topic": "Projectile Motion",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "ప్రక్షేపక గమనంలో గరిష్ట క్షితిజ సమాంతర వ్యాప్తిని పొందడానికి ప్రయోగ కోణం ఎంత ఉండాలి?",
+        "options": ["30°", "45°", "60°", "90°"]
+      },
+      "hi": {
+        "question": "प्रक्षेप्य गति में अधिकतम क्षैतिज परास प्राप्त करने के लिए प्रक्षेपण कोण कितना होना चाहिए?",
+        "options": ["30°", "45°", "60°", "90°"]
+      }
+    }
+  },
+  {
+    "id": "q-mpc-c-001",
+    "subject_id": "mpc-chemistry",
+    "subject_name": "Intermediate MPC Chemistry",
+    "level": "intermediate",
+    "question": "What is the hybridization and bond angle in a methane (CH4) molecule?",
+    "options": ["sp² and 120°", "sp³ and 109.5°", "sp and 180°", "dsp² and 90°"],
+    "correct_answer": "sp³ and 109.5°",
+    "explanation": "Carbon in methane undergoes sp³ hybridization forming a symmetrical tetrahedral shape with 109.5° bond angles.",
+    "topic": "Chemical Bonding",
+    "difficulty": "intermediate",
+    "translations": {
+      "te": {
+        "question": "మీథేన్ (CH4) అణువులో సంకరీకరణం మరియు బంధ కోణం ఎంత?",
+        "options": ["sp² మరియు 120°", "sp³ మరియు 109.5°", "sp మరియు 180°", "dsp² మరియు 90°"]
+      },
+      "hi": {
+        "question": "मीथेन (CH4) अणु में संकरण और बंध कोण क्या है?",
+        "options": ["sp² और 120°", "sp³ और 109.5°", "sp और 180°", "dsp² और 90°"]
+      }
+    }
+  },
+  {
+    "id": "q-bipc-b-001",
+    "subject_id": "bipc-biology",
+    "subject_name": "Intermediate BiPC Biology",
+    "level": "intermediate",
+    "question": "What is the structural and functional filtration unit of the human kidney?",
+    "options": ["Neuron", "Nephron", "Alveoli", "Hepatocyte"],
+    "correct_answer": "Nephron",
+    "explanation": "Each kidney contains approximately 1 million nephrons responsible for filtering metabolic blood waste.",
+    "topic": "Excretory System",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "మానవ మూత్రపిండాల యొక్క నిర్మాణాత్మక మరియు క్రియాత్మక ప్రమాణం ఏది?",
+        "options": ["న్యూరాన్", "నెఫ్రాన్", "వాయుగోణులు", "హెపటోసైట్"]
+      },
+      "hi": {
+        "question": "मानव वृक्क (किडनी) की संरचनात्मक और कार्यात्मक निस्यंदन इकाई क्या है?",
+        "options": ["न्यूरॉन", "नेफ्रॉन", "एल्वियोली", "हेपेटोसाइट"]
+      }
+    }
+  },
+  {
+    "id": "q-mec-e-001",
+    "subject_id": "mec-economics",
+    "subject_name": "Intermediate MEC Economics",
+    "level": "intermediate",
+    "question": "What happens to the quantity demanded of a normal good when its market price increases, according to the Law of Demand?",
+    "options": ["Increases", "Decreases", "Remains constant", "Becomes zero"],
+    "correct_answer": "Decreases",
+    "explanation": "The Law of Demand states an inverse relationship between price and quantity demanded (ceteris paribus).",
+    "topic": "Law of Demand",
+    "difficulty": "beginner",
+    "translations": {
+      "te": {
+        "question": "డిమాండ్ సూత్రం ప్రకారం, ఒక వస్తువు ధర పెరిగినప్పుడు దాని డిమాండ్ పరిమాణం ఏమవుతుంది?",
+        "options": ["పెరుగుతుంది", "తగ్గుతుంది", "స్థిరంగా ఉంటుంది", "సున్నా అవుతుంది"]
+      },
+      "hi": {
+        "question": "मांग के नियम के अनुसार, जब किसी सामान्य वस्तु की कीमत बढ़ती है, तो मांग की मात्रा पर क्या प्रभाव पड़ता है?",
+        "options": ["बढ़ती है", "घटती है", "स्थिर रहती है", "शून्य हो जाती है"]
+      }
+    }
+  },
+  {
+    "id": "q-cec-c-001",
+    "subject_id": "cec-civics",
+    "subject_name": "Intermediate CEC Civics",
+    "level": "intermediate",
+    "question": "Under which Article of the Indian Constitution can citizens approach the Supreme Court for enforcement of Fundamental Rights?",
+    "options": ["Article 21", "Article 32", "Article 44", "Article 356"],
+    "correct_answer": "Article 32",
+    "explanation": "Article 32 guarantees the Right to Constitutional Remedies, called the 'heart and soul of the Constitution' by Dr. Ambedkar.",
+    "topic": "Fundamental Rights",
+    "difficulty": "intermediate",
+    "translations": {
+      "te": {
+        "question": "ప్రాథమిక హక్కుల అమలు కోసం పౌరులు ఏ అధికరణం ప్రకారం సుప్రీంకోర్టును ఆశ్రయించవచ్చు?",
+        "options": ["ఆర్టికల్ 21", "ఆర్టికల్ 32", "ఆర్టికల్ 44", "ఆర్టికల్ 356"]
+      },
+      "hi": {
+        "question": "मौलिक अधिकारों के प्रवर्तन के लिए नागरिक संविधान के किस अनुच्छेद के तहत सर्वोच्च न्यायालय जा सकते हैं?",
+        "options": ["अनुच्छेद 21", "अनुच्छेद 32", "अनुच्छेद 44", "अनुच्छेद 356"]
+      }
+    }
+  }
+]

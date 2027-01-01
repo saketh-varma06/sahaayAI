@@ -1,0 +1,123 @@
+[
+  {
+    "id": "task-001",
+    "title": "Build a Simple Study Timetable & Weekly Goal",
+    "subject": "Study Skills & Planning",
+    "level": "class_10",
+    "task_type": "Create a simple chart",
+    "instructions": [
+      "List the subjects you are studying this term",
+      "Assign 45-minute study blocks with 10-minute rest intervals",
+      "Include two dedicated revision periods during the weekend",
+      "Mark one subject where you need extra practice or peer discussion"
+    ],
+    "estimated_time": "30 minutes",
+    "required_materials": ["Paper / Notebook", "Pen / Ruler", "No internet needed"],
+    "difficulty": "Beginner",
+    "submission_method": "Self-check & review with a mentor, parent, or elder sibling",
+    "evaluation_criteria": "Balanced subject distribution, realistic breaks, and weekly revision slot",
+    "is_completed": false,
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "task-002",
+    "title": "Natural Indicator Chemistry Experiment (Turmeric pH Test)",
+    "subject": "General Science",
+    "level": "class_10",
+    "task_type": "Complete a small experiment",
+    "instructions": [
+      "Mix half a spoon of turmeric powder with a few drops of water on white paper to make indicator paper",
+      "Apply a drop of lemon juice (acid) - note that it stays bright yellow",
+      "Apply a drop of washing soap or detergent solution (base) - observe color turn deep reddish-brown",
+      "Apply lemon juice over the red stain - observe color return to yellow due to neutralization"
+    ],
+    "estimated_time": "20 minutes",
+    "required_materials": ["Kitchen turmeric powder", "Lemon or vinegar", "Washing soap water", "Scrap paper"],
+    "difficulty": "Beginner",
+    "submission_method": "Record your observations in your science notes",
+    "evaluation_criteria": "Accurate recording of color change transitions and understanding acid-base neutralization",
+    "is_completed": false,
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "task-003",
+    "title": "Shadow & Trigonometry Flagpole Height Estimation",
+    "subject": "Mathematics",
+    "level": "class_10",
+    "task_type": "Solve five problems / Practical measurement",
+    "instructions": [
+      "Stand under the morning sun with a 1-meter vertical stick or ruler",
+      "Measure the length of the stick's shadow on flat ground",
+      "Immediately measure the shadow length of a nearby tree, light pole, or building",
+      "Using similar triangles (Stick Height / Stick Shadow = Object Height / Object Shadow), calculate the unknown height"
+    ],
+    "estimated_time": "25 minutes",
+    "required_materials": ["1-meter stick or measuring tape", "Notebook", "Sunny morning sunlight"],
+    "difficulty": "Intermediate",
+    "submission_method": "Write down your step-by-step ratio calculations",
+    "evaluation_criteria": "Proper application of tangent angle ratio or similar triangles proportion",
+    "is_completed": false,
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "task-004",
+    "title": "Village / Neighborhood Economic Activity Census",
+    "subject": "Social Studies & Economics",
+    "level": "class_10",
+    "task_type": "Identify objects or examples around you",
+    "instructions": [
+      "Identify 10 working adults in your family or neighbourhood",
+      "Record their daily occupation (e.g., farmer, shopkeeper, teacher, mechanic)",
+      "Classify each into Primary, Secondary, or Tertiary economic sector",
+      "Write a short paragraph analyzing which sector employs the most people in your immediate surroundings"
+    ],
+    "estimated_time": "35 minutes",
+    "required_materials": ["Notebook", "Pen"],
+    "difficulty": "Beginner",
+    "submission_method": "Share summary with your social studies teacher or peer group",
+    "evaluation_criteria": "Correct classification into economic sectors and thoughtful summary paragraph",
+    "is_completed": false,
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "task-005",
+    "title": "Draft a Formal Application for Fee Concession / Bonafide",
+    "subject": "English Communication",
+    "level": "class_10",
+    "task_type": "Write a short paragraph / Formal correspondence",
+    "instructions": [
+      "Address the letter to the Principal of your institution",
+      "Include proper formal heading: Date, To address, Subject line with 'Reg.'",
+      "State your name, roll number, stream/class, and household financial context respectfully",
+      "Request verification for scholarship submission or fee concession politely",
+      "Close with 'Yours obediently' and signature space"
+    ],
+    "estimated_time": "25 minutes",
+    "required_materials": ["Paper", "Pen"],
+    "difficulty": "Beginner",
+    "submission_method": "Practice letter draft kept in your career portfolio",
+    "evaluation_criteria": "Correct formal layout, polite tone, clear subject line, and grammatical accuracy",
+    "is_completed": false,
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "task-006",
+    "title": "Write a Beginner Python Algorithm: Simple Interest Calculator",
+    "subject": "Computer Science / MPC",
+    "level": "intermediate",
+    "task_type": "Create a basic coding exercise",
+    "instructions": [
+      "Write a short algorithm or pseudocode to calculate Simple Interest: SI = (P * T * R) / 100",
+      "Ask the user for Principal (P), Time in years (T), and Rate of Interest (R)",
+      "Calculate total repayment amount = Principal + Interest",
+      "Test with P = 10000, T = 2 years, R = 7% (Answer should be SI = 1400, Total = 11400)"
+    ],
+    "estimated_time": "20 minutes",
+    "required_materials": ["Notebook or any basic phone/computer coding sandbox"],
+    "difficulty": "Beginner",
+    "submission_method": "Execute code or dry run with pen and paper",
+    "evaluation_criteria": "Correct mathematical formula, variable naming, and input/output structure",
+    "is_completed": false,
+    "verification_status": "DEMO_DATA"
+  }
+]

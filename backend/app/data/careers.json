@@ -1,0 +1,515 @@
+[
+  {
+    "id": "software-developer",
+    "name": "Software Developer",
+    "category": "Technology & Computing",
+    "what_they_do": "Designs, writes, and tests computer code to build mobile apps, websites, software systems, and cloud applications that solve real-world problems.",
+    "relevant_subjects": ["Mathematics", "Computer Science", "Physics", "English"],
+    "pathways": ["MPC", "Polytechnic (Computer Engineering)", "Diploma IT", "Any Stream + Coding Bootcamps"],
+    "suggested_courses": [
+      "B.Tech in Computer Science / Information Technology / AI & ML",
+      "BCA (Bachelor of Computer Applications)",
+      "B.Sc in Computer Science / Data Science",
+      "Diploma in Computer Engineering"
+    ],
+    "skills_required": ["Programming (Python, Java, JavaScript)", "Logical Problem Solving", "Algorithms & Data Structures", "Team Collaboration"],
+    "work_environments": ["Tech companies", "Startups", "Remote from home", "Banking & Finance IT units", "Government digital services (NIC)"],
+    "beginner_activities": [
+      "Learn basic Python or HTML/CSS on free mobile apps or YouTube",
+      "Build a simple calculator or personalized portfolio webpage",
+      "Solve beginner mathematical logic puzzles and coding challenges"
+    ],
+    "possible_higher_studies": ["M.Tech in CS/AI", "MS in Computer Science abroad", "MBA in Technology Management"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "aicte-pragati-girls", "siemens-scholarship-program", "infosys-stem-stars"],
+    "reality_check": "Technology changes rapidly; developers must continuously learn new frameworks. Long hours in front of screens are normal, but remote work and creative problem-solving are high.",
+    "education_routes": [
+      "Degree Route: Class 10 → Intermediate MPC → JEE/EAMCET → B.Tech CSE (4 yrs)",
+      "Diploma Route: Class 10 → POLYCET → Diploma Computer Engg (3 yrs) → Lateral B.Tech or Junior Dev role",
+      "BCA Route: Class 10 → Any 10+2 stream with Maths/Comp → BCA (3 yrs) → MCA / Software Developer"
+    ],
+    "source": "AICTE Model Curriculum & Industry Standards 2026",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "data-analyst",
+    "name": "Data Analyst",
+    "category": "Technology & Analytics",
+    "what_they_do": "Collects, organizes, and analyzes business and scientific data to help organizations, hospitals, and governments make informed decisions.",
+    "relevant_subjects": ["Mathematics", "Statistics", "Computer Science", "Economics"],
+    "pathways": ["MPC", "MEC", "B.Sc Statistics", "BCA"],
+    "suggested_courses": [
+      "B.Sc Data Science / Statistics / Mathematics",
+      "B.Tech in Computer Science / Data Engineering",
+      "B.Com with Analytics / Economics (Honours)",
+      "BCA with Data Analytics Electives"
+    ],
+    "skills_required": ["Spreadsheets (Excel/Sheets)", "SQL Database Queries", "Python/R for Data Analysis", "Data Visualization (Power BI/Tableau)"],
+    "work_environments": ["E-commerce firms", "Consultancies", "Healthcare organizations", "Banks", "Public research institutes"],
+    "beginner_activities": [
+      "Analyze cricket match scores or school exam marks using spreadsheets",
+      "Create charts illustrating family monthly budgets or village demographic trends",
+      "Complete a beginner SQL course on free mobile platforms"
+    ],
+    "possible_higher_studies": ["M.Sc Data Science", "Master in Business Analytics", "M.Stat at Indian Statistical Institute"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "reliance-foundation-ug", "central-sector-scheme-csss"],
+    "reality_check": "Involves clean, methodical work verifying numbers; storytelling with charts is just as important as computing formulas.",
+    "education_routes": [
+      "MPC Route: 10+2 MPC → B.Tech or B.Sc Data Science → Business Analyst",
+      "Commerce Route: 10+2 MEC → B.Com Analytics / B.A. Economics → Data Analyst"
+    ],
+    "source": "NASSCOM FutureSkills Prime Career Framework",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "cybersecurity-analyst",
+    "name": "Cybersecurity Analyst",
+    "category": "Technology & Security",
+    "what_they_do": "Protects digital systems, cloud networks, banking apps, and sensitive national data against hackers, cyber attacks, and fraud.",
+    "relevant_subjects": ["Computer Science", "Mathematics", "Physics"],
+    "pathways": ["MPC", "Polytechnic (Computer/IT)", "B.Tech CSE Cyber Security"],
+    "suggested_courses": [
+      "B.Tech in Cyber Security / Information Security",
+      "B.Sc in Cyber Forensics / Computer Science",
+      "Diploma in Computer Networking"
+    ],
+    "skills_required": ["Computer Networks (TCP/IP)", "Ethical Hacking Fundamentals", "Linux Operating System", "Risk Assessment"],
+    "work_environments": ["Cyber security agencies", "Banks and fintech companies", "Defence and police cyber cells", "Large IT enterprises"],
+    "beginner_activities": [
+      "Learn how passwords, two-factor authentication, and encryption work",
+      "Explore Linux commands on a laptop or free browser sandbox",
+      "Read about real-world phishing and cyber defence case studies"
+    ],
+    "possible_higher_studies": ["M.Tech Cyber Security", "Industry Certifications: CEH, CompTIA Security+, CISSP"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "aicte-pragati-girls", "ffe-engineering-scholarship"],
+    "reality_check": "Requires high responsibility and ethics. Incident response can involve emergency alerts outside regular hours.",
+    "education_routes": [
+      "Degree Route: 10+2 MPC → B.Tech CSE (Cybersecurity) → Security Analyst",
+      "Certification Route: Any Degree/Diploma + Networking (CCNA) + Ethical Hacking → SOC Analyst"
+    ],
+    "source": "National Cyber Security Strategy Guidelines",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "doctor",
+    "name": "Doctor (Allopathic / Ayush)",
+    "category": "Healthcare & Medicine",
+    "what_they_do": "Diagnoses illnesses, prescribes treatments, performs medical procedures, and saves lives in hospitals, clinics, and rural health centers.",
+    "relevant_subjects": ["Biology (Zoology & Botany)", "Chemistry", "Physics", "English"],
+    "pathways": ["BiPC"],
+    "suggested_courses": [
+      "MBBS (Bachelor of Medicine & Bachelor of Surgery - 5.5 Years)",
+      "BAMS / BHMS / BUMS (Ayurvedic / Homeopathic / Unani Medicine)",
+      "BDS (Bachelor of Dental Surgery)"
+    ],
+    "skills_required": ["Clinical Diagnosis", "Patient Empathy", "Composure Under Pressure", "Continuous Medical Learning"],
+    "work_environments": ["Government & private hospitals", "Primary Health Centres (PHCs)", "Specialty clinics", "Medical colleges"],
+    "beginner_activities": [
+      "Volunteer at community health camps or blood donation drives",
+      "Learn first-aid basics and cardiopulmonary resuscitation (CPR)",
+      "Read anatomy and health science articles in student magazines"
+    ],
+    "possible_higher_studies": ["MD / MS (Doctor of Medicine / Master of Surgery)", "Super-specialty (DM / MCh)"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "ongc-foundation-scholarship", "hdfc-parivartan-ecss"],
+    "reality_check": "Requires intensive, multi-year dedication (5.5 years MBBS + 3 years MD/MS). Night duties, emergency calls, and high emotional resilience are essential.",
+    "education_routes": [
+      "Standard Route: Class 10 → Intermediate BiPC → NEET-UG Entrance → MBBS (4.5 yrs + 1 yr compulsory internship) → Registered Medical Practitioner"
+    ],
+    "source": "National Medical Commission (NMC)",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "nurse",
+    "name": "Registered Nurse / Nursing Officer",
+    "category": "Healthcare & Nursing",
+    "what_they_do": "Delivers hands-on medical care, administers medications, monitors patient vital signs, and supports patient recovery and family education.",
+    "relevant_subjects": ["Biology", "Chemistry", "English"],
+    "pathways": ["BiPC", "GNM Diploma (Science/Arts)"],
+    "suggested_courses": [
+      "B.Sc Nursing (4 Years degree program)",
+      "GNM (General Nursing and Midwifery - 3 Years diploma)",
+      "Post-Basic B.Sc Nursing"
+    ],
+    "skills_required": ["Clinical Patient Care", "Medication Safety", "Compassion & Patience", "Emergency Reaction"],
+    "work_environments": ["Government AIIMS & district hospitals", "Private super-specialty hospitals", "International healthcare institutions", "Community clinics"],
+    "beginner_activities": [
+      "Learn about infection control, hand hygiene, and vital health signs",
+      "Support family elders with medication schedules and comfort care",
+      "Explore nursing career opportunities in military nursing services (MNS)"
+    ],
+    "possible_higher_studies": ["M.Sc Nursing (Critical Care, Pediatric, Community)", "Nurse Practitioner qualifications"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "santoor-women-scholarship", "kotak-kanya-scholarship"],
+    "reality_check": "Physical stamina is needed for long shifts on feet. Huge global demand with high migration opportunities to UK, Gulf, and North America.",
+    "education_routes": [
+      "B.Sc Nursing Route: Class 10 → BiPC → State Nursing Entrance / NEET → B.Sc Nursing (4 yrs) → Nursing Officer",
+      "GNM Route: Class 10 → 10+2 Any Stream (Preference Science) → GNM Diploma (3 yrs) → Hospital Staff Nurse"
+    ],
+    "source": "Indian Nursing Council (INC)",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "pharmacist",
+    "name": "Pharmacist",
+    "category": "Pharmaceutical Sciences",
+    "what_they_do": "Prepares, dispenses, and verifies prescription medications, counsels patients on drug interactions, and conducts quality testing in pharmaceutical labs.",
+    "relevant_subjects": ["Chemistry", "Biology", "Mathematics", "Physics"],
+    "pathways": ["BiPC", "MPC (Eligible for B.Pharm)"],
+    "suggested_courses": [
+      "B.Pharm (Bachelor of Pharmacy - 4 Years)",
+      "Pharm.D (Doctor of Pharmacy - 6 Years clinical program)",
+      "D.Pharm (Diploma in Pharmacy - 2 Years)"
+    ],
+    "skills_required": ["Chemical Formulation", "Drug Interaction Awareness", "Pharmacy Law & Ethics", "Quality Assurance"],
+    "work_environments": ["Pharmaceutical manufacturing plants", "Hospital pharmacies", "Retail medical stores", "Drug testing laboratories"],
+    "beginner_activities": [
+      "Learn to read medication labels and expiry dates accurately",
+      "Understand how active ingredients (e.g. Paracetamol) work in human bodies",
+      "Visit a community pharmacy and observe dispensing procedures"
+    ],
+    "possible_higher_studies": ["M.Pharm in Pharmacology / Pharmaceutics", "MBA in Pharmaceutical Management"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "reliance-foundation-ug", "tata-trust-means-grant"],
+    "reality_check": "Both BiPC and MPC students can study B.Pharm. Career options span from opening your own licensed pharmacy to working in Hyderabad's Pharma City export hubs.",
+    "education_routes": [
+      "Degree Route: Class 10 → BiPC / MPC → TS EAMCET Pharmacy → B.Pharm (4 yrs) → Registered Pharmacist (PCI)",
+      "Diploma Route: Class 10 → 10+2 Science → D.Pharm (2 yrs) → Retail Pharmacy License"
+    ],
+    "source": "Pharmacy Council of India (PCI)",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "agriculture-officer",
+    "name": "Agriculture Officer / Agronomist",
+    "category": "Agriculture & Rural Development",
+    "what_they_do": "Advises farmers on crop yields, soil health, drip irrigation, sustainable fertilizers, and implements government agricultural schemes.",
+    "relevant_subjects": ["Biology (Botany)", "Chemistry", "Physics"],
+    "pathways": ["BiPC", "Diploma in Agriculture"],
+    "suggested_courses": [
+      "B.Sc (Hons) Agriculture (4 Years)",
+      "B.Sc Horticulture / Forestry / Sericulture",
+      "B.Tech Agricultural Engineering"
+    ],
+    "skills_required": ["Soil Health Testing", "Crop Disease Diagnostics", "Agri-tech Knowledge", "Farmer Communication in Local Language"],
+    "work_environments": ["State Agriculture Departments", "Agro-chemical & seed companies", "Agricultural research stations (ICAR/PJTSAU)", "NABARD & rural banks"],
+    "beginner_activities": [
+      "Test soil drainage or seed germination experiments at home",
+      "Learn about organic compost and natural pest control methods",
+      "Observe seasonal crop rotations and irrigation practices in your locality"
+    ],
+    "possible_higher_studies": ["M.Sc Agriculture (Agronomy, Plant Pathology)", "MBA in Agribusiness"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "ongc-foundation-scholarship", "reliance-foundation-ug"],
+    "reality_check": "Involves regular travel to rural farm fields and exposure to weather. Highly respected role bringing scientific methods to rural prosperity.",
+    "education_routes": [
+      "Standard Route: Class 10 → BiPC → TS EAMCET (Agri stream) / ICAR AIEEA → B.Sc Agriculture (4 yrs) → Agriculture Extension Officer (AEO) or Bank Specialist Officer (AFO)"
+    ],
+    "source": "Indian Council of Agricultural Research (ICAR)",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "civil-engineer",
+    "name": "Civil Engineer",
+    "category": "Engineering & Construction",
+    "what_they_do": "Plans, designs, supervises, and constructs buildings, bridges, dams, roads, water supply pipelines, and urban infrastructure.",
+    "relevant_subjects": ["Mathematics", "Physics", "Engineering Drawing"],
+    "pathways": ["MPC", "Polytechnic (Civil Engineering)"],
+    "suggested_courses": [
+      "B.Tech in Civil Engineering (4 Years)",
+      "Diploma in Civil Engineering (3 Years)",
+      "B.Arch (Architecture)"
+    ],
+    "skills_required": ["Structural Design", "AutoCAD & 3D Modeling", "Site Project Management", "Cost Estimation & Surveying"],
+    "work_environments": ["Construction project sites", "Government Public Works Department (R&B/Irrigation)", "Engineering consultancies", "Infrastructure developers"],
+    "beginner_activities": [
+      "Observe construction techniques, beam supports, and materials used in local buildings",
+      "Practice drawing accurate scaled sketches of room floor plans",
+      "Learn beginner computer-aided drafting (CAD) software"
+    ],
+    "possible_higher_studies": ["M.Tech in Structural Engineering / Geo-technical", "NICMAR Construction Management"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "aicte-pragati-girls", "siemens-scholarship-program"],
+    "reality_check": "Involves outdoor fieldwork on sunny construction sites, safety compliance, and coordinating with diverse on-site contractor teams.",
+    "education_routes": [
+      "Degree Route: Class 10 → MPC → JEE/EAMCET → B.Tech Civil (4 yrs) → Site Engineer / Assistant Executive Engineer (AEE)",
+      "Polytechnic Route: Class 10 → POLYCET → Diploma Civil (3 yrs) → Sub-Engineer or lateral B.Tech"
+    ],
+    "source": "Institution of Engineers (India)",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "chartered-accountant",
+    "name": "Chartered Accountant (CA)",
+    "category": "Finance & Commerce",
+    "what_they_do": "Audits company financial records, files tax returns, advises businesses on legal financial compliance, and designs cost-saving strategies.",
+    "relevant_subjects": ["Accountancy", "Commerce", "Economics", "Mathematics"],
+    "pathways": ["MEC", "CEC", "Any Stream after 10+2"],
+    "suggested_courses": [
+      "Chartered Accountancy Course (ICAI Foundation → Intermediate → Articleship → Final)",
+      "B.Com (Honours) pursued concurrently",
+      "CMA (Cost and Management Accountancy)"
+    ],
+    "skills_required": ["Financial Auditing", "Corporate Taxation Law", "Analytical Precision", "Business Ethics"],
+    "work_environments": ["Audit & accounting firms (Big 4)", "Corporate headquarters", "Independent private practice", "Government revenue boards"],
+    "beginner_activities": [
+      "Study family income and expenditure ledger or local shop bookkeeping",
+      "Understand GST concepts and invoices from everyday grocery bills",
+      "Read business headlines in financial newspapers"
+    ],
+    "possible_higher_studies": ["DISA (Information Systems Audit)", "CFA (Chartered Financial Analyst)", "Insolvency Professional"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "kotak-kanya-scholarship", "central-sector-scheme-csss"],
+    "reality_check": "Exams have low pass percentages and require self-discipline and hundreds of hours of study along with 2-3 years of mandatory articleship training.",
+    "education_routes": [
+      "Foundation Route: Class 10 → 10+2 (MEC/CEC preferred) → Register with ICAI for CA Foundation → CA Inter → 3 Years Practical Articleship → CA Final → Qualified CA"
+    ],
+    "source": "Institute of Chartered Accountants of India (ICAI)",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "teacher",
+    "name": "School Teacher / Educator",
+    "category": "Education & Teaching",
+    "what_they_do": "Teaches academic subjects, inspires curious minds, prepares lesson plans, assesses student progress, and shapes the next generation of citizens.",
+    "relevant_subjects": ["Any Subject: Maths, Sciences, Social Studies, English, Telugu, Hindi"],
+    "pathways": ["Any Stream (MPC, BiPC, MEC, CEC, Humanities)"],
+    "suggested_courses": [
+      "B.Ed (Bachelor of Education - 2 Years after Graduation)",
+      "D.El.Ed (Diploma in Elementary Education - 2 Years after Class 12)",
+      "Integrated 4-Year B.A. B.Ed / B.Sc. B.Ed (ITEP)",
+      "M.Sc / M.A. in subject (for Junior College Lecturer)"
+    ],
+    "skills_required": ["Subject Mastery", "Classroom Communication", "Patience & Empathy", "Instructional Design"],
+    "work_environments": ["Government schools (Zilla Parishad / Model Schools)", "Private schools & international academies", "Junior colleges", "Online tutoring platforms"],
+    "beginner_activities": [
+      "Tutor younger neighbourhood students or siblings in homework",
+      "Practice explaining difficult concepts simply with chalk and diagrams",
+      "Participate in public speaking and storytelling activities"
+    ],
+    "possible_higher_studies": ["M.Ed (Master of Education)", "Ph.D for University Professorship"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "santoor-women-scholarship", "tata-trust-means-grant"],
+    "reality_check": "Stable career with good work-life balance and school vacations. Government school teaching positions (DSC/TET) involve competitive recruitment examinations.",
+    "education_routes": [
+      "Secondary School Teacher: 10+2 → B.Sc / B.A. (3 yrs) → B.Ed (2 yrs) → Qualify TET / DSC → School Assistant",
+      "Primary School Teacher: 10+2 Any Stream → D.El.Ed (2 yrs) → Qualify TET → SGT (Secondary Grade Teacher)"
+    ],
+    "source": "National Council for Teacher Education (NCTE)",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "lawyer",
+    "name": "Lawyer / Advocate / Legal Counsel",
+    "category": "Law & Justice",
+    "what_they_do": "Represents clients in courts, drafts contracts, advises businesses and citizens on rights, and ensures legal justice is upheld.",
+    "relevant_subjects": ["Civics", "Political Science", "History", "English", "Logic"],
+    "pathways": ["CEC", "Humanities / Arts", "MEC", "Any 10+2 Stream"],
+    "suggested_courses": [
+      "5-Year Integrated Law (BA LLB / BBA LLB / B.Com LLB after Class 12)",
+      "3-Year LLB (after any bachelor degree)"
+    ],
+    "skills_required": ["Legal Research", "Argumentation & Debate", "Drafting Legal Documents", "Ethical Integrity"],
+    "work_environments": ["High Courts & District Courts", "Corporate Law Firms", "Legal departments of banks and MNCs", "Human rights organizations"],
+    "beginner_activities": [
+      "Read the preamble and fundamental rights in the Indian Constitution",
+      "Participate in school debates and mock parliament events",
+      "Analyze consumer protection rights and court judgment summaries"
+    ],
+    "possible_higher_studies": ["LL.M (Master of Laws in Constitutional / Corporate Law)", "Judicial Services Exam for Judge post"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "kotak-kanya-scholarship", "central-sector-scheme-csss"],
+    "reality_check": "Court litigation takes time to build a clientele and network. Corporate legal counsel roles offer structured corporate hours and starting salaries.",
+    "education_routes": [
+      "Integrated Route: Class 10 → 10+2 Any Stream → CLAT / TS LAWCET → 5-Year Integrated B.A. LLB / BBA LLB → All India Bar Exam (AIBE) → Enrolled Advocate"
+    ],
+    "source": "Bar Council of India (BCI)",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "journalist",
+    "name": "Journalist / News Reporter",
+    "category": "Media & Communication",
+    "what_they_do": "Investigates events, interviews public figures, writes news reports, and creates video and audio stories for newspapers, TV, and digital portals.",
+    "relevant_subjects": ["English", "Telugu / Hindi", "Political Science", "History", "Sociology"],
+    "pathways": ["Humanities / Arts", "CEC", "Any Stream"],
+    "suggested_courses": [
+      "BJMC (Bachelor of Journalism & Mass Communication - 3 Years)",
+      "B.A. in Media Studies / English Literature / Telugu Literature",
+      "Post Graduate Diploma in Journalism (IIMC / Asian College of Journalism)"
+    ],
+    "skills_required": ["News Investigation", "Clear Writing & Reporting", "Video/Mobile Journalism", "Fact Verification"],
+    "work_environments": ["News channels", "Print newspapers", "Digital news websites", "Radio & podcasting networks", "Field reporting"],
+    "beginner_activities": [
+      "Write news articles about local village or school events for a bulletin board",
+      "Practice interviewing grandparents or teachers on community history",
+      "Read diverse newspapers in regional language and English"
+    ],
+    "possible_higher_studies": ["Master in Mass Communication", "Specialized Investigative Journalism fellowships"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "santoor-women-scholarship"],
+    "reality_check": "Deadlines can be fast-paced during breaking news. Social media fact-checking and digital video skills are vital in today's media world.",
+    "education_routes": [
+      "Media Route: Class 10 → 10+2 Any Stream → B.A. Journalism / Mass Comm (3 yrs) → Trainee Reporter"
+    ],
+    "source": "Press Council of India (PCI)",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "graphic-designer",
+    "name": "Graphic & UI/UX Designer",
+    "category": "Design & Creative Arts",
+    "what_they_do": "Creates visual illustrations, logos, app interfaces, brand posters, and animations that communicate ideas clearly to users.",
+    "relevant_subjects": ["Drawing / Fine Arts", "Computer Science", "English", "Psychology"],
+    "pathways": ["Humanities / Arts", "Any 10+2 Stream", "Polytechnic Animation/Graphics"],
+    "suggested_courses": [
+      "B.Des (Bachelor of Design in Visual Communication / Interaction Design)",
+      "BFA (Bachelor of Fine Arts)",
+      "Diploma in Graphic Design & Multimedia",
+      "B.Sc in Multimedia & Animation"
+    ],
+    "skills_required": ["Visual Composition & Color Theory", "Design Software (Figma, Photoshop, Illustrator)", "UI/UX User Empathy", "Typography"],
+    "work_environments": ["Advertising agencies", "Product tech companies", "Design studios", "Freelance from anywhere"],
+    "beginner_activities": [
+      "Practice drawing sketches, hand lettering, and logo ideas on paper",
+      "Experiment with free graphic design tools like Canva or Inkscape",
+      "Redesign a poster for a local festival or school science fair"
+    ],
+    "possible_higher_studies": ["M.Des at NID / IIT IDC", "Interaction Design Specializations"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "sitaram-jindal-foundation"],
+    "reality_check": "A strong portfolio of actual design work matters far more than formal degrees. Freelance opportunities are abundant.",
+    "education_routes": [
+      "Design Degree: Class 10 → 10+2 Any Stream → UCEED / NID DAT Entrance → B.Des (4 yrs) → UI/UX Product Designer",
+      "Skill Route: Class 10 → 10+2 → Graphic Design Certification + Online Portfolio (Behance) → Agency Designer"
+    ],
+    "source": "National Institute of Design (NID)",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "entrepreneur",
+    "name": "Entrepreneur / Business Founder",
+    "category": "Business & Entrepreneurship",
+    "what_they_do": "Identifies unmet customer needs, builds a business or startup, manages finances, hires talent, and creates employment for the community.",
+    "relevant_subjects": ["Commerce", "Economics", "Mathematics", "Subject of their business idea"],
+    "pathways": ["MEC", "CEC", "MPC", "Polytechnic", "Any Stream"],
+    "suggested_courses": [
+      "BBA (Bachelor of Business Administration)",
+      "B.Com in Entrepreneurship & Innovation",
+      "B.Tech with Incubation Minor",
+      "Vocational Skill Diploma with MSME Training"
+    ],
+    "skills_required": ["Business Planning", "Financial Budgeting", "Sales & Negotiation", "Resilience & Risk Management"],
+    "work_environments": ["Own startup office", "Retail outlets", "Manufacturing units", "Agri-business centres"],
+    "beginner_activities": [
+      "Organize a small school event stall or project sale to learn costs vs profits",
+      "Interview a local shopkeeper or farmer about their biggest operational hurdles",
+      "Draft a 1-page business plan for solving a waste management or tutoring need"
+    ],
+    "possible_higher_studies": ["MBA in Entrepreneurship", "Incubator programmes (T-Hub, WE-Hub, Atal Incubation)"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "reliance-foundation-ug"],
+    "reality_check": "No guaranteed salary at start; involves calculated risk and hard work. Can access government schemes like Mudra loans, PMEGP, and Startup India.",
+    "education_routes": [
+      "Any Route: Any educational stream provides domain knowledge; combine with basic accounting, sales experience, and MSME incubation."
+    ],
+    "source": "Ministry of Micro, Small & Medium Enterprises (MSME)",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "bank-officer",
+    "name": "Bank Probationary Officer (PO) / Clerk",
+    "category": "Banking & Financial Services",
+    "what_they_do": "Processes loans, manages customer savings, assesses creditworthiness of businesses, and facilitates digital banking transactions.",
+    "relevant_subjects": ["Commerce", "Economics", "Mathematics", "English", "Reasoning"],
+    "pathways": ["MEC", "CEC", "MPC", "Any Bachelor Degree"],
+    "suggested_courses": [
+      "Any Bachelor Degree (B.Com, B.Sc, B.A., B.Tech, BBA)"
+    ],
+    "skills_required": ["Quantitative Aptitude", "Logical Reasoning", "Customer Service", "Banking Regulatory Norms"],
+    "work_environments": ["Public Sector Banks (SBI, PNB, Canara Bank)", "Private Banks (HDFC, ICICI)", "Regional Rural Banks (RRBs)"],
+    "beginner_activities": [
+      "Visit a local bank branch and learn how savings accounts, passbooks, and UPI work",
+      "Practice solving speed-maths and percentage calculation tricks",
+      "Read general awareness current affairs capsules"
+    ],
+    "possible_higher_studies": ["JAIIB / CAIIB Banking certifications", "MBA in Banking & Finance"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "central-sector-scheme-csss", "hdfc-parivartan-ecss"],
+    "reality_check": "Requires passing competitive exams (IBPS PO, SBI PO) with strict negative marking. Excellent job security and benefits in public sector banks.",
+    "education_routes": [
+      "Degree + Exam Route: Class 10 → 10+2 Any Stream → Any Degree (3-4 yrs) → IBPS PO / SBI PO Exam → Scale-I Bank Officer"
+    ],
+    "source": "Institute of Banking Personnel Selection (IBPS)",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "government-administrator",
+    "name": "Civil Servant / Government Administrator (IAS / IPS / Group-1)",
+    "category": "Civil Services & Governance",
+    "what_they_do": "Administers districts, executes welfare programs, enforces law and order, and shapes government public policies for millions of citizens.",
+    "relevant_subjects": ["History", "Political Science", "Geography", "Economics", "Current Affairs"],
+    "pathways": ["Humanities / Arts", "CEC", "MEC", "MPC", "BiPC (Any Graduate degree)"],
+    "suggested_courses": [
+      "Any Bachelor's Degree recognized by UGC (B.A., B.Sc., B.Com, B.Tech, MBBS)"
+    ],
+    "skills_required": ["Policy Analysis", "Leadership & Integrity", "Administrative Problem-Solving", "Public Communication"],
+    "work_environments": ["District Collectorates", "State Secretariats", "Central Government Ministries", "Police Headquarters"],
+    "beginner_activities": [
+      "Read a national daily newspaper regularly to understand government policies",
+      "Learn how your Gram Panchayat, Mandal, and District Collectorate function",
+      "Practice essay writing on social topics like education, health, and agriculture"
+    ],
+    "possible_higher_studies": ["Public Policy Degrees (LBSNAA training / Harvard Kennedy School)"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "central-sector-scheme-csss"],
+    "reality_check": "UPSC Civil Services is one of India's most competitive exams (<0.1% selection). State Public Service Commissions (TSPSC Group 1, 2) also offer prestigious gazetted roles.",
+    "education_routes": [
+      "Graduate Route: Class 10 → 10+2 (Any Stream) → Any Bachelor's Degree (3-4 yrs) → UPSC / State PSC Examination (Prelims, Mains, Interview) → Administrative Officer"
+    ],
+    "source": "Union Public Service Commission (UPSC)",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "lab-technician",
+    "name": "Medical Laboratory Technician",
+    "category": "Allied Health Sciences",
+    "what_they_do": "Performs diagnostic blood tests, pathology tests, and analyzes laboratory samples using precision medical analyzers to help doctors detect diseases.",
+    "relevant_subjects": ["Biology", "Chemistry", "Basic Physics"],
+    "pathways": ["BiPC", "DMLT after Class 10/12"],
+    "suggested_courses": [
+      "B.Sc Medical Laboratory Technology (BMLT - 3 Years)",
+      "Diploma in Medical Laboratory Technology (DMLT - 2 Years)"
+    ],
+    "skills_required": ["Pathology Testing", "Laboratory Equipment Calibration", "Sterilization Protocols", "Data Record Keeping"],
+    "work_environments": ["Hospital clinical laboratories", "Diagnostic centres (Vijaya Diagnostics, Apollo)", "Blood banks", "Public health testing labs"],
+    "beginner_activities": [
+      "Understand microscope optics and cellular structures in school biology practicals",
+      "Learn what blood hemoglobin and platelet counts indicate",
+      "Observe sample collection protocols during family medical visits"
+    ],
+    "possible_higher_studies": ["M.Sc MLT in Pathology / Hematology"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "sitaram-jindal-foundation"],
+    "reality_check": "Requires precision and hygiene; errors in testing can lead to wrong diagnoses. High local demand in every town and district hospital.",
+    "education_routes": [
+      "DMLT Route: Class 10 / 10+2 Science → DMLT Diploma (2 yrs) → Certified Lab Tech",
+      "Degree Route: Class 10 → BiPC → B.Sc MLT (3 yrs) → Senior Lab Technologist / Diagnostic Supervisor"
+    ],
+    "source": "Paramedical Board of Telangana & National Allied Health Council",
+    "verification_status": "DEMO_DATA"
+  },
+  {
+    "id": "environmental-scientist",
+    "name": "Environmental Scientist / Green Officer",
+    "category": "Environmental Sciences & Sustainability",
+    "what_they_do": "Monitors air and water quality, conducts environmental impact assessments, designs waste management systems, and protects forests and water bodies.",
+    "relevant_subjects": ["Biology", "Chemistry", "Geography", "Physics"],
+    "pathways": ["BiPC", "MPC"],
+    "suggested_courses": [
+      "B.Sc in Environmental Science / Forestry / Ecology",
+      "B.Tech in Environmental Engineering",
+      "B.Sc in Life Sciences with Sustainability Minor"
+    ],
+    "skills_required": ["Water & Air Pollution Testing", "GIS Mapping", "Environmental Law & Compliance", "Ecological Conservation"],
+    "work_environments": ["State Pollution Control Boards", "Renewable energy projects", "Forest departments", "Environmental NGOs and CSR arms"],
+    "beginner_activities": [
+      "Participate in rainwater harvesting and tree plantation drives in your community",
+      "Test drinking water quality using basic water testing field kits",
+      "Document native plant and animal species in your local ecosystem"
+    ],
+    "possible_higher_studies": ["M.Sc / M.Tech in Environmental Engineering & Sustainability Management"],
+    "related_scholarship_ids": ["telangana-epass-postmatric", "reliance-foundation-ug", "tata-trust-means-grant"],
+    "reality_check": "Combines scientific laboratory tests with outdoor field sampling of lakes, forests, and industrial zones.",
+    "education_routes": [
+      "Science Route: Class 10 → BiPC / MPC → B.Sc / B.Tech Environmental Science (3-4 yrs) → Pollution Control Officer / Sustainability Consultant"
+    ],
+    "source": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+    "verification_status": "DEMO_DATA"
+  }
+]
