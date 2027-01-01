@@ -4,9 +4,22 @@ import { MOCK_PATHWAYS, MOCK_CAREERS, MOCK_SUBJECTS, MOCK_QUIZZES, MOCK_TASKS } 
 import { calculateClientMatchScore } from './matchingEngine';
 import { mandanaClientService } from './mandanaService';
 
-const BACKEND_URL = 'http://localhost:8000';
+// Set VITE_API_URL at build time to point at a deployed backend.
+// Locally it defaults to the FastAPI dev server; on the deployed site
+// (no VITE_API_URL) we skip the network call and use the built-in
+// demo fallback data directly, so the live demo works standalone.
+const BACKEND_URL =
+  import.meta.env.VITE_API_URL ??
+  (typeof window !== 'undefined' &&
+  (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
+    ? 'http://localhost:8000'
+    : '');
 
 async function safeFetch<T>(endpoint: string, options?: RequestInit, fallbackData?: T): Promise<T> {
+  if (!BACKEND_URL) {
+    if (fallbackData !== undefined) return fallbackData;
+    throw new Error('No backend configured (demo mode)');
+  }
   try {
     const res = await fetch(`${BACKEND_URL}${endpoint}`, {
       ...options,

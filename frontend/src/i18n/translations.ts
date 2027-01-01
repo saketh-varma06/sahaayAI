@@ -1,13 +1,13 @@
 export const translations = {
   en: {
-    appName: "SahaayAI",
+    appName: "sahaayAI",
     tagline: "Find the right opportunity. Understand it. Take the next step.",
     subtitle: "An intelligent multilingual assistant that helps students discover scholarships and turn complicated eligibility requirements into a simple action plan.",
     trustStatement: "Answers are grounded in verified sources whenever available.",
-    finalMessage: "Every opportunity should be understandable. SahaayAI helps students discover scholarships, understand eligibility, prepare documents, and take the next step with confidence.",
+    finalMessage: "Every opportunity should be understandable. sahaayAI helps students discover scholarships, understand eligibility, prepare documents, and take the next step with confidence.",
     nav: {
       home: "Home",
-      chat: "Ask SahaayAI",
+      chat: "Ask sahaayAI",
       scholarships: "Scholarships",
       checklist: "My Checklist",
       documents: "Documents",
@@ -33,9 +33,9 @@ export const translations = {
       actDesc: "Generate a personalized document checklist and step-by-step action roadmap."
     },
     chat: {
-      welcomeTitle: "Hi! I'm SahaayAI 👋",
+      welcomeTitle: "Hi! I'm sahaayAI 👋",
       welcomeSubtitle: "What opportunity are you looking for today?",
-      inputPlaceholder: "Ask SahaayAI anything about scholarships…",
+      inputPlaceholder: "Ask sahaayAI anything about scholarships…",
       suggest1: "Find scholarships for engineering students",
       suggest2: "I am studying engineering and my family income is ₹2 lakh",
       suggest3: "What documents do I need for Telangana ePASS?",
@@ -122,11 +122,11 @@ export const translations = {
     }
   },
   te: {
-    appName: "సహాయ్ AI (SahaayAI)",
+    appName: "సహాయ్ AI (sahaayAI)",
     tagline: "సరైన అవకాశాన్ని కనుగొనండి. అర్థం చేసుకోండి. తదుపరి అడుగు వేయండి.",
     subtitle: "విద్యార్థులు స్కాలర్‌షిప్‌లను కనుగొనడానికి మరియు క్లిష్టమైన అర్హత నిబంధనలను సులభమైన కార్యాచరణ ప్రణాళికగా మార్చడానికి రూపొందించబడిన బహుభాషా AI సహాయకుడు.",
     trustStatement: "సమాధానాలు ధృవీకరించబడిన అధికారిక మూలాల ఆధారంగా ఇవ్వబడతాయి.",
-    finalMessage: "ప్రతి విద్యార్థికి స్కాలర్‌షిప్ అవకాశం సులభంగా అర్థం కావాలి. SahaayAI ద్వారా అర్హతను అర్థం చేసుకోండి, పత్రాలను సిద్ధం చేసుకోండి మరియు నమ్మకంతో దరఖాస్తు చేసుకోండి.",
+    finalMessage: "ప్రతి విద్యార్థికి స్కాలర్‌షిప్ అవకాశం సులభంగా అర్థం కావాలి. sahaayAI ద్వారా అర్హతను అర్థం చేసుకోండి, పత్రాలను సిద్ధం చేసుకోండి మరియు నమ్మకంతో దరఖాస్తు చేసుకోండి.",
     nav: {
       home: "హోమ్",
       chat: "సహాయ్ AI ని అడగండి",
@@ -244,11 +244,11 @@ export const translations = {
     }
   },
   hi: {
-    appName: "सहाय AI (SahaayAI)",
+    appName: "सहाय AI (sahaayAI)",
     tagline: "सही अवसर खोजें। समझें। अगला कदम उठाएं।",
     subtitle: "एक बुद्धिमान बहुभाषी सहायक जो छात्रों को छात्रवृत्ति खोजने और जटिल पात्रता नियमों को एक सरल कार्य योजना में बदलने में मदद करता है।",
     trustStatement: "उत्तर हमेशा सत्यापित आधिकारिक स्रोतों पर आधारित होते हैं।",
-    finalMessage: "हर अवसर आसानी से समझने योग्य होना चाहिए। SahaayAI छात्रों को छात्रवृत्ति खोजने, पात्रता समझने, दस्तावेज तैयार करने और आत्मविश्वास से आवेदन करने में मदद करता है।",
+    finalMessage: "हर अवसर आसानी से समझने योग्य होना चाहिए। sahaayAI छात्रों को छात्रवृत्ति खोजने, पात्रता समझने, दस्तावेज तैयार करने और आत्मविश्वास से आवेदन करने में मदद करता है।",
     nav: {
       home: "होम",
       chat: "सहाय AI से पूछें",

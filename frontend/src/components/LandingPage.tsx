@@ -77,9 +77,16 @@ export const LandingPage: React.FC = () => {
             <span>{t.trustStatement}</span>
           </div>
 
+          {/* Highlight chips */}
+          <div className="flex flex-wrap items-center justify-center gap-2 pt-1 text-xs font-medium text-slate-600">
+            <span className="px-3 py-1.5 bg-white border border-slate-200 rounded-full shadow-xs">🌐 English · తెలుగు · हिन्दी</span>
+            <span className="px-3 py-1.5 bg-white border border-slate-200 rounded-full shadow-xs">🎓 Scholarships + career pathways</span>
+            <span className="px-3 py-1.5 bg-white border border-slate-200 rounded-full shadow-xs">✅ Source · Confidence · Next step on every match</span>
+          </div>
+
           {/* Live Persona Quick Bar */}
           <div className="pt-6">
-            <div className="inline-flex items-center space-x-3 bg-white px-4 py-2 rounded-xl border border-slate-200 shadow-sm text-xs text-slate-600">
+            <div className="inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 bg-white px-4 py-2.5 rounded-xl max-w-full border border-slate-200 shadow-sm text-xs text-slate-600">
               <span className="font-semibold text-slate-900">Current Demo Profile:</span>
               <span className="bg-blue-50 text-brand-700 px-2 py-0.5 rounded font-medium">
                 {studentProfile.name} • {studentProfile.course} (2nd Year, Telangana)
@@ -102,11 +109,11 @@ export const LandingPage: React.FC = () => {
       <section className="py-16 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <p className="text-xs font-bold uppercase tracking-wider text-brand-600">Core Experience</p>
-          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">
+          <h2 className="text-xl sm:text-3xl font-bold text-slate-900 mt-1 leading-snug">
             UNDERSTAND → FIND → VERIFY → EXPLAIN → CHECKLIST → ACT
           </h2>
           <p className="text-sm text-slate-500 mt-2 max-w-2xl mx-auto">
-            Not just another chat interface. SahaayAI transforms confusing, scattered scholarship rules into verified personalized steps.
+            Not just another chat interface. sahaayAI transforms confusing, scattered scholarship rules into verified personalized steps.
           </p>
         </div>
 
@@ -149,7 +156,7 @@ export const LandingPage: React.FC = () => {
               {t.hero.understandDesc} Powered by Mandana cognitive reasoning (LEAN, TENSION, TAKE).
             </p>
             <div className="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-mandana-600">
-              <span>Ask SahaayAI in plain words</span>
+              <span>Ask sahaayAI in plain words</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </div>
           </div>
@@ -187,7 +194,7 @@ export const LandingPage: React.FC = () => {
               <span>NEW MAJOR MODULE</span>
             </div>
             <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight">
-              SahaayAI LEARN & PATH
+              sahaayAI LEARN & PATH
             </h2>
             <p className="text-indigo-200 text-sm sm:text-base font-medium">
               “Choose your path. Build your skills. Reach your goal.”
@@ -278,7 +285,7 @@ export const LandingPage: React.FC = () => {
                 <span>The Core Differentiator</span>
               </div>
               <h3 className="text-2xl font-bold text-slate-900">
-                “SahaayAI converts scattered opportunity information into a verified, personalized action plan.”
+                “sahaayAI converts scattered opportunity information into a verified, personalized action plan.”
               </h3>
               <p className="text-sm text-slate-600 leading-relaxed">
                 Rather than generic hallucinations, every recommendation is backed by three non-negotiable guarantees:
@@ -343,7 +350,7 @@ export const LandingPage: React.FC = () => {
               onClick={() => setCurrentPage('chat')}
               className="px-5 py-2.5 text-xs font-semibold bg-brand-600 hover:bg-brand-700 text-white rounded-lg shadow-sm transition-all"
             >
-              Ask SahaayAI Today
+              Ask sahaayAI Today
             </button>
             <button
               onClick={() => setCurrentPage('documents')}
@@ -351,6 +358,11 @@ export const LandingPage: React.FC = () => {
             >
               Upload Scholarship Notice (PDF)
             </button>
+          </div>
+          <div className="pt-5 mt-2 border-t border-slate-100 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs text-slate-500">
+            <span>Built for the Think Beyond Microsoft hackathon</span>
+            <a href="https://github.com/saketh-varma06/sahaayAI" target="_blank" rel="noreferrer" className="font-medium text-brand-600 hover:underline">GitHub repo</a>
+            <a href="https://saketh-varma06.github.io/sahaayAI/" target="_blank" rel="noreferrer" className="font-medium text-brand-600 hover:underline">Live demo</a>
           </div>
         </div>
       </footer>

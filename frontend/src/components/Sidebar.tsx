@@ -156,7 +156,7 @@ export const Sidebar: React.FC = () => {
           </p>
         </div>
         <div className="flex items-center space-x-2 text-[10px] text-slate-400">
-          <span>SahaayAI v1.0</span>
+          <span>sahaayAI v1.0</span>
           <span>•</span>
           <span>Mandana Reasoning</span>
         </div>
